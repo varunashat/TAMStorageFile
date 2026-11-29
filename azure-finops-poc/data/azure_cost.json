@@ -1,17 +1,17 @@
 {
   "version": "v3-multi-client-month-filter",
-  "generatedAt": "2026-11-28 23:33 UTC",
-  "sourceBlob": "etihad-dashboard/Dashboard-Reports-EtihadAirways-actual-cost/20261101-20261130/ca5fcff9-4624-4586-aa8f-6664abc5c92d/part_0_0001.csv, difc/difc-dashboard-actual-cost/20261101-20261130/f68b0956-7605-40a9-8cbf-e7de2a1a76c7/part_0_0001.csv",
+  "generatedAt": "2026-11-29 23:56 UTC",
+  "sourceBlob": "etihad-dashboard/Dashboard-Reports-EtihadAirways-actual-cost/20261101-20261130/a0086b9d-1a25-4e63-972a-c0e50ceacef8/part_0_0001.csv, difc/difc-dashboard-actual-cost/20261101-20261130/78a8b908-40db-40f0-96b9-65b89a77b7a5/part_0_0001.csv",
   "sourceBlobs": [
     {
       "clientKey": "etihad",
       "clientName": "Etihad Airways",
-      "blob": "etihad-dashboard/Dashboard-Reports-EtihadAirways-actual-cost/20261101-20261130/ca5fcff9-4624-4586-aa8f-6664abc5c92d/part_0_0001.csv"
+      "blob": "etihad-dashboard/Dashboard-Reports-EtihadAirways-actual-cost/20261101-20261130/a0086b9d-1a25-4e63-972a-c0e50ceacef8/part_0_0001.csv"
     },
     {
       "clientKey": "difc",
       "clientName": "DIFC",
-      "blob": "difc/difc-dashboard-actual-cost/20261101-20261130/f68b0956-7605-40a9-8cbf-e7de2a1a76c7/part_0_0001.csv"
+      "blob": "difc/difc-dashboard-actual-cost/20261101-20261130/78a8b908-40db-40f0-96b9-65b89a77b7a5/part_0_0001.csv"
     }
   ],
   "clientList": [
@@ -40,14 +40,14 @@
       "name": "Etihad Airways",
       "prefix": "etihad-dashboard/",
       "status": "Loaded",
-      "sourceBlob": "etihad-dashboard/Dashboard-Reports-EtihadAirways-actual-cost/20261101-20261130/ca5fcff9-4624-4586-aa8f-6664abc5c92d/part_0_0001.csv",
+      "sourceBlob": "etihad-dashboard/Dashboard-Reports-EtihadAirways-actual-cost/20261101-20261130/a0086b9d-1a25-4e63-972a-c0e50ceacef8/part_0_0001.csv",
       "months": {
         "2026-11": {
           "summary": {
-            "totalCost": 281943.9,
+            "totalCost": 282874.06,
             "subscriptionCount": 48,
-            "resourceGroupCount": 969,
-            "resourceCount": 214233
+            "resourceGroupCount": 968,
+            "resourceCount": 220852
           },
           "monthList": [
             "2026-11"
@@ -55,223 +55,223 @@
           "costByClient": [
             {
               "name": "Etihad Airways",
-              "cost": 281943.9
+              "cost": 282874.06
             }
           ],
           "costByMonth": [
             {
               "name": "2026-11",
-              "cost": 281943.9
+              "cost": 282874.06
             }
           ],
           "costBySubscription": [
             {
               "name": "EDP2 PROD",
-              "cost": 133393.6
+              "cost": 134364.29
             },
             {
               "name": "Spoke_EY_Digital",
-              "cost": 35964.28
+              "cost": 35723.03
             },
             {
               "name": "Connected Ops",
-              "cost": 33981.63
+              "cost": 34198.65
             },
             {
               "name": "Amadeus Data Platform",
-              "cost": 24824.24
+              "cost": 25264.22
             },
             {
               "name": "EDP2 PPE",
-              "cost": 8182.48
+              "cost": 8336.36
             },
             {
               "name": "AI Hub - PPE",
-              "cost": 7568.28
+              "cost": 7372.12
             },
             {
               "name": "Dev_Test_EY_Digital",
-              "cost": 6020.99
-            },
-            {
-              "name": "PPE_Spoke_EY_Digital",
-              "cost": 4716.2
+              "cost": 5851.54
             },
             {
               "name": "Conversation Platform - PROD",
-              "cost": 4324.84
+              "cost": 5613.5
             },
             {
-              "name": "AVD Production",
-              "cost": 2609.11
+              "name": "PPE_Spoke_EY_Digital",
+              "cost": 4560.09
             },
             {
               "name": "AI HUB",
-              "cost": 2417.06
+              "cost": 2509.68
             },
             {
-              "name": "Source Code Management",
-              "cost": 2069.19
-            },
-            {
-              "name": "Managed File Transfer Prod",
-              "cost": 1933.21
-            },
-            {
-              "name": "Connected OPS PPE",
-              "cost": 1682.37
+              "name": "EVS PreProd",
+              "cost": 2196.07
             },
             {
               "name": "Hub_EY_Digital",
-              "cost": 1147.12
+              "cost": 1799.72
             },
             {
-              "name": "SecOps Azure LogsToQRadar",
-              "cost": 1128.65
+              "name": "Source Code Management",
+              "cost": 1678.95
+            },
+            {
+              "name": "AVD Production",
+              "cost": 1626.36
+            },
+            {
+              "name": "Managed File Transfer Prod",
+              "cost": 1426.6
+            },
+            {
+              "name": "Connected OPS PPE",
+              "cost": 1017.07
             },
             {
               "name": "FPR production",
-              "cost": 1057.25
+              "cost": 1014.02
             },
             {
-              "name": "Landing Zone",
-              "cost": 994.86
+              "name": "SecOps Azure LogsToQRadar",
+              "cost": 909.58
             },
             {
               "name": "Crew PDA (F2O)",
-              "cost": 970.51
+              "cost": 881.83
             },
             {
-              "name": "Cargo PROD Azure Subscription",
-              "cost": 805.54
+              "name": "Landing Zone",
+              "cost": 873.87
             },
             {
               "name": "SecurityOperations Azure QRadar Inegration",
-              "cost": 672.56
+              "cost": 664.17
             },
             {
               "name": "Landing Zone PPE",
-              "cost": 664.94
-            },
-            {
-              "name": "Managed File Transfer PPE",
-              "cost": 563.04
+              "cost": 632.07
             },
             {
               "name": "Crew PDA (F2O) - PPE",
-              "cost": 559.87
+              "cost": 493.32
             },
             {
-              "name": "EVS Production",
-              "cost": 499.2
+              "name": "BCG-DM-PPE",
+              "cost": 447.9
+            },
+            {
+              "name": "Cargo PROD Azure Subscription",
+              "cost": 445.65
             }
           ],
           "costByService": [
             {
               "name": "Storage",
-              "cost": 80624.78
+              "cost": 83955.9
             },
             {
               "name": "SaaS",
-              "cost": 64496.76
+              "cost": 67495.35
             },
             {
               "name": "Virtual Machines",
-              "cost": 49744.4
+              "cost": 47869.39
             },
             {
               "name": "Azure Synapse Analytics",
-              "cost": 22460.23
+              "cost": 22453.56
             },
             {
               "name": "Microsoft Fabric",
-              "cost": 22135.94
+              "cost": 22135.78
             },
             {
               "name": "Azure Cosmos DB",
-              "cost": 10670.49
+              "cost": 10347.82
             },
             {
               "name": "API Management",
-              "cost": 3114.02
-            },
-            {
-              "name": "Azure Database for PostgreSQL",
-              "cost": 2579.83
-            },
-            {
-              "name": "Virtual Network",
-              "cost": 2551.5
-            },
-            {
-              "name": "Microsoft Copilot Studio",
-              "cost": 2510.47
+              "cost": 3067.86
             },
             {
               "name": "Log Analytics",
-              "cost": 2494.53
+              "cost": 2623.92
             },
             {
-              "name": "GitHub",
-              "cost": 2132.46
+              "name": "Azure Database for PostgreSQL",
+              "cost": 2576.35
             },
             {
-              "name": "Azure Data Factory v2",
-              "cost": 1825.73
-            },
-            {
-              "name": "Redis Cache",
-              "cost": 1633.38
+              "name": "Virtual Network",
+              "cost": 2075.61
             },
             {
               "name": "Azure App Service",
-              "cost": 1585.16
+              "cost": 1763.46
+            },
+            {
+              "name": "GitHub",
+              "cost": 1742.22
+            },
+            {
+              "name": "Redis Cache",
+              "cost": 1580.72
+            },
+            {
+              "name": "Microsoft Copilot Studio",
+              "cost": 1516.24
+            },
+            {
+              "name": "Azure Data Factory v2",
+              "cost": 1391.9
             },
             {
               "name": "Load Balancer",
-              "cost": 1494.13
-            },
-            {
-              "name": "Event Hubs",
-              "cost": 1350.91
+              "cost": 1305.79
             },
             {
               "name": "Application Gateway",
-              "cost": 1350.43
-            },
-            {
-              "name": "Bandwidth",
-              "cost": 764.81
-            },
-            {
-              "name": "Azure Bastion",
-              "cost": 694.6
-            },
-            {
-              "name": "Backup",
-              "cost": 667.22
+              "cost": 1121.29
             },
             {
               "name": "Foundry Models",
-              "cost": 656.07
+              "cost": 893.49
+            },
+            {
+              "name": "Event Hubs",
+              "cost": 780.04
+            },
+            {
+              "name": "Bandwidth",
+              "cost": 672.61
+            },
+            {
+              "name": "Azure Bastion",
+              "cost": 637.99
+            },
+            {
+              "name": "Azure DDOS Protection",
+              "cost": 476.81
             },
             {
               "name": "Azure Front Door Service",
-              "cost": 549.83
+              "cost": 463.75
             },
             {
-              "name": "Azure Container Apps",
-              "cost": 387.31
+              "name": "Azure DevOps",
+              "cost": 459.83
             },
             {
-              "name": "Azure Cognitive Search",
-              "cost": 362.23
+              "name": "Backup",
+              "cost": 448.11
             }
           ],
           "costByResourceGroup": [
             {
               "name": "Unassigned",
-              "cost": 149794.0
+              "cost": 149560.77
             },
             {
               "name": "ComplexEventProcessingMonthlyBilling",
@@ -283,97 +283,97 @@
             },
             {
               "name": "rg-edp-prod-data-storage-platform",
-              "cost": 7794.45
+              "cost": 11221.17
             },
             {
               "name": "rg-aicp-uaenorth",
-              "cost": 3134.12
+              "cost": 4645.97
             },
             {
               "name": "DATABRICKS-RG-AZDB-EDM-UC-PROD-UAENORTH-QY3FIRUAEXHBI",
-              "cost": 2724.85
-            },
-            {
-              "name": "rg-aics",
-              "cost": 2595.82
-            },
-            {
-              "name": "copilot-credits-rg",
-              "cost": 2510.47
+              "cost": 2521.61
             },
             {
               "name": "rg-edp-cops-prod-realtime-ingest-process-platform",
-              "cost": 2273.73
+              "cost": 2399.4
+            },
+            {
+              "name": "rg-aics",
+              "cost": 2339.8
             },
             {
               "name": "rg-aicp",
-              "cost": 2233.25
-            },
-            {
-              "name": "rg-edp-prod-data-serving-platform",
-              "cost": 1961.94
+              "cost": 2265.44
             },
             {
               "name": "central-infosec-ms-weu",
-              "cost": 1553.68
+              "cost": 2119.93
             },
             {
-              "name": "RG-MFT-PROD-INGEST",
-              "cost": 1526.85
+              "name": "rg-zella-stage",
+              "cost": 1992.48
             },
             {
-              "name": "DATABRICKS-RG-AZDB-EDP-PROD-UAENORTH-BODBWEMHHFHVM",
-              "cost": 1093.72
+              "name": "copilot-credits-rg",
+              "cost": 1516.24
             },
             {
-              "name": "DATABRICKS-RG-AZDB-EDPPROD-COPS-UAENORTH-YR5GMPTO4HLYM",
-              "cost": 1066.34
-            },
-            {
-              "name": "rg-edp-prod-cbi-data-storage-platform",
-              "cost": 947.36
-            },
-            {
-              "name": "DATABRICKS-MRG-AZDB-EDP-CBI-PROD-UAENORTH",
-              "cost": 936.85
-            },
-            {
-              "name": "proded-eymobile-resources",
-              "cost": 905.24
-            },
-            {
-              "name": "rg-edp-prod-data-ingest-platform",
-              "cost": 852.96
-            },
-            {
-              "name": "rg-prod-ai-contact-center-intelligence",
-              "cost": 822.33
+              "name": "rg-edp-prod-data-serving-platform",
+              "cost": 1466.89
             },
             {
               "name": "RG-EDP-DATA-SERVING-TABLEAU-PLATFORM",
-              "cost": 820.19
-            },
-            {
-              "name": "rg-guestvalue-data-ingest-process-platform",
-              "cost": 780.49
-            },
-            {
-              "name": "DATABRICKS-RG-AZDB-EDP-PROD-UAENORTH-REVENUEMGMT-GAXKD7IJGK5KW",
-              "cost": 760.33
+              "cost": 1214.48
             },
             {
               "name": "rg-uaen-prod-1a_ingest_analytics-cmg",
-              "cost": 750.99
+              "cost": 1209.16
+            },
+            {
+              "name": "RG-MFT-PROD-INGEST",
+              "cost": 1164.75
+            },
+            {
+              "name": "DATABRICKS-RG-AZDB-EDPPROD-COPS-UAENORTH-YR5GMPTO4HLYM",
+              "cost": 1010.74
             },
             {
               "name": "DATABRICKS-RG-AZDB-EDP-GUESTVALUE-PROD-UAENORTH-FOMFDKNVWQYTK",
-              "cost": 746.85
+              "cost": 998.8
+            },
+            {
+              "name": "DATABRICKS-RG-AZDB-EDP-PROD-UAENORTH-BODBWEMHHFHVM",
+              "cost": 902.14
+            },
+            {
+              "name": "rg-prod-ai-contact-center-intelligence",
+              "cost": 895.82
+            },
+            {
+              "name": "rg-prod-cops-weu",
+              "cost": 777.85
+            },
+            {
+              "name": "proded-eymobile-resources",
+              "cost": 771.49
+            },
+            {
+              "name": "ey-uaenor-hub-rg",
+              "cost": 741.07
+            },
+            {
+              "name": "DATABRICKS-MRG-AZDB-EDP-CBI-PROD-UAENORTH",
+              "cost": 707.52
+            },
+            {
+              "name": "rg-edm-prod-data-platform",
+              "cost": 641.58
             }
           ],
           "costByRegion": [
             {
               "name": "uaenorth",
-              "cost": 163529.68
+              "cost": 162839.91
             },
             {
               "name": "Unassigned",
@@ -381,67 +381,67 @@
             },
             {
               "name": "westeurope",
-              "cost": 19410.85
+              "cost": 19431.53
             },
             {
               "name": "northeurope",
-              "cost": 14088.34
+              "cost": 14326.01
             },
             {
               "name": "All Regions",
-              "cost": 8006.7
+              "cost": 10904.45
             },
             {
               "name": "uaecentral",
-              "cost": 3496.2
-            },
-            {
-              "name": "EastUS",
-              "cost": 2175.05
+              "cost": 2400.24
             },
             {
               "name": "swedencentral",
-              "cost": 1834.84
+              "cost": 1820.1
+            },
+            {
+              "name": "EastUS",
+              "cost": 1785.91
             },
             {
               "name": "EastUS2",
-              "cost": 286.27
+              "cost": 294.95
             },
             {
               "name": "WestUS",
-              "cost": 158.55
+              "cost": 104.06
             },
             {
               "name": "southindia",
-              "cost": 50.52
+              "cost": 60.27
             },
             {
               "name": "southeastasia",
-              "cost": 43.72
-            },
-            {
-              "name": "westus2",
-              "cost": 35.03
+              "cost": 44.25
             },
             {
               "name": "uksouth",
-              "cost": 24.95
+              "cost": 31.55
+            },
+            {
+              "name": "westus2",
+              "cost": 20.3
             },
             {
               "name": "CentralUS",
-              "cost": 14.29
+              "cost": 15.79
             },
             {
               "name": "NorthCentralUs",
-              "cost": 8.96
+              "cost": 15.08
             },
             {
               "name": "eastasia",
-              "cost": 4.01
+              "cost": 3.73
             },
             {
               "name": "centralindia",
-              "cost": 0.06
+              "cost": 0.04
             },
             {
               "name": "canadaeast",
@@ -467,115 +467,119 @@
           "dailyTrend": [
             {
               "date": "2026-11-01",
-              "cost": 20454.25
+              "cost": 14404.26
             },
             {
               "date": "2026-11-02",
-              "cost": 5946.87
+              "cost": 664.37
             },
             {
               "date": "2026-11-03",
-              "cost": 5973.64
+              "cost": 8911.39
             },
             {
               "date": "2026-11-04",
-              "cost": 6488.65
+              "cost": 11327.14
             },
             {
               "date": "2026-11-05",
-              "cost": 0.0
+              "cost": 4064.77
             },
             {
               "date": "2026-11-06",
-              "cost": 25236.41
+              "cost": 27718.92
             },
             {
               "date": "2026-11-07",
-              "cost": 1638.92
+              "cost": 2415.08
             },
             {
               "date": "2026-11-08",
-              "cost": 4280.41
+              "cost": 322.84
             },
             {
               "date": "2026-11-09",
-              "cost": 380.64
+              "cost": 3074.05
             },
             {
               "date": "2026-11-10",
-              "cost": 4685.49
+              "cost": 2296.04
             },
             {
               "date": "2026-11-11",
-              "cost": 3162.24
+              "cost": 5618.7
             },
             {
               "date": "2026-11-12",
-              "cost": 3984.23
+              "cost": 1838.49
             },
             {
               "date": "2026-11-13",
-              "cost": 12833.44
+              "cost": 7419.55
             },
             {
               "date": "2026-11-14",
-              "cost": 6232.54
+              "cost": 4587.77
             },
             {
               "date": "2026-11-15",
-              "cost": 32137.0
+              "cost": 33649.39
             },
             {
               "date": "2026-11-16",
-              "cost": 4098.94
+              "cost": 1260.98
             },
             {
               "date": "2026-11-17",
-              "cost": 8076.82
+              "cost": 1552.73
             },
             {
               "date": "2026-11-18",
-              "cost": 7348.52
+              "cost": 1984.6
             },
             {
               "date": "2026-11-19",
-              "cost": 9486.72
+              "cost": 14011.1
             },
             {
               "date": "2026-11-20",
-              "cost": 0.0
+              "cost": 4201.87
             },
             {
               "date": "2026-11-21",
-              "cost": 94775.97
+              "cost": 95485.72
             },
             {
               "date": "2026-11-22",
-              "cost": 6848.47
+              "cost": 13096.5
             },
             {
               "date": "2026-11-23",
-              "cost": 0.0
+              "cost": 1197.37
             },
             {
               "date": "2026-11-24",
-              "cost": 0.0
+              "cost": 3875.4
             },
             {
               "date": "2026-11-25",
-              "cost": 0.0
+              "cost": 9808.86
             },
             {
               "date": "2026-11-26",
-              "cost": 6567.96
+              "cost": 783.23
             },
             {
               "date": "2026-11-27",
-              "cost": 0.0
+              "cost": 3741.84
             },
             {
               "date": "2026-11-28",
-              "cost": 11305.76
+              "cost": 1062.3
+            },
+            {
+              "date": "2026-11-29",
+              "cost": 2498.77
             }
           ],
           "topResources": [
@@ -640,6 +644,18 @@
               "region": "uaenorth"
             },
             {
+              "cost": 11212.42,
+              "clientKey": "etihad",
+              "clientName": "Etihad Airways",
+              "month": "2026-11",
+              "resourceName": "stedpprod",
+              "resourceId": "/subscriptions/8222ce10-b482-4ac7-9874-73177da43423/resourceGroups/rg-edp-prod-data-storage-platform/providers/Microsoft.Storage/storageAccounts/stedpprod",
+              "subscriptionName": "EDP2 PROD",
+              "resourceGroup": "rg-edp-prod-data-storage-platform",
+              "service": "Storage",
+              "region": "uaenorth"
+            },
+            {
               "cost": 8949.5,
               "clientKey": "etihad",
               "clientName": "Etihad Airways",
@@ -652,24 +668,12 @@
               "region": "northeurope"
             },
             {
-              "cost": 7785.01,
-              "clientKey": "etihad",
-              "clientName": "Etihad Airways",
-              "month": "2026-11",
-              "resourceName": "stedpprod",
-              "resourceId": "/subscriptions/8222ce10-b482-4ac7-9874-73177da43423/resourceGroups/rg-edp-prod-data-storage-platform/providers/Microsoft.Storage/storageAccounts/stedpprod",
-              "subscriptionName": "EDP2 PROD",
-              "resourceGroup": "rg-edp-prod-data-storage-platform",
-              "service": "Storage",
-              "region": "uaenorth"
-            },
-            {
               "cost": 6324.48,
               "clientKey": "etihad",
               "clientName": "Etihad Airways",
               "month": "2026-11",
               "resourceName": "",
-              "resourceId": "/providers/Microsoft.Capacity/reservationOrders/676f6972-5034-4136-abfe-4fcdf4bfc693/reservations/",
+              "resourceId": "/providers/Microsoft.Capacity/reservationOrders/87017537-77e5-4c01-8d4f-9c48c3944391/reservations/",
               "subscriptionName": "EDP2 PROD",
               "resourceGroup": "Unassigned",
               "service": "Microsoft Fabric",
@@ -681,7 +685,7 @@
               "clientName": "Etihad Airways",
               "month": "2026-11",
               "resourceName": "",
-              "resourceId": "/providers/Microsoft.Capacity/reservationOrders/87017537-77e5-4c01-8d4f-9c48c3944391/reservations/",
+              "resourceId": "/providers/Microsoft.Capacity/reservationOrders/676f6972-5034-4136-abfe-4fcdf4bfc693/reservations/",
               "subscriptionName": "EDP2 PROD",
               "resourceGroup": "Unassigned",
               "service": "Microsoft Fabric",
@@ -698,6 +702,18 @@
               "resourceGroup": "Unassigned",
               "service": "Virtual Machines",
               "region": "uaenorth"
+            },
+            {
+              "cost": 3578.22,
+              "clientKey": "etihad",
+              "clientName": "Etihad Airways",
+              "month": "2026-11",
+              "resourceName": "foundry-prod-ai-cp-uaen-02",
+              "resourceId": "/subscriptions/cb6adc14-ada8-4530-ae32-cca4503b33c5/resourceGroups/rg-aicp-uaenorth/providers/Microsoft.CognitiveServices/accounts/foundry-prod-ai-cp-uaen-02",
+              "subscriptionName": "Conversation Platform - PROD",
+              "resourceGroup": "rg-aicp-uaenorth",
+              "service": "SaaS",
+              "region": "All Regions"
             },
             {
               "cost": 3326.41,
@@ -741,7 +757,7 @@
               "clientName": "Etihad Airways",
               "month": "2026-11",
               "resourceName": "",
-              "resourceId": "/providers/Microsoft.Capacity/reservationOrders/d2707216-19a1-45ec-9d07-46a136d9fb93/reservations/",
+              "resourceId": "/providers/Microsoft.Capacity/reservationOrders/1cd90b6c-2dde-4580-8236-2569c820bca1/reservations/",
               "subscriptionName": "EDP2 PROD",
               "resourceGroup": "Unassigned",
               "service": "Microsoft Fabric",
@@ -753,7 +769,7 @@
               "clientName": "Etihad Airways",
               "month": "2026-11",
               "resourceName": "",
-              "resourceId": "/providers/Microsoft.Capacity/reservationOrders/1cd90b6c-2dde-4580-8236-2569c820bca1/reservations/",
+              "resourceId": "/providers/Microsoft.Capacity/reservationOrders/d2707216-19a1-45ec-9d07-46a136d9fb93/reservations/",
               "subscriptionName": "EDP2 PROD",
               "resourceGroup": "Unassigned",
               "service": "Microsoft Fabric",
@@ -820,7 +836,7 @@
               "region": "westeurope"
             },
             {
-              "cost": 2562.95,
+              "cost": 2328.6,
               "clientKey": "etihad",
               "clientName": "Etihad Airways",
               "month": "2026-11",
@@ -830,18 +846,6 @@
               "resourceGroup": "rg-aics",
               "service": "SaaS",
               "region": "All Regions"
-            },
-            {
-              "cost": 2222.3,
-              "clientKey": "etihad",
-              "clientName": "Etihad Airways",
-              "month": "2026-11",
-              "resourceName": "coworkPOCUsers",
-              "resourceId": "/subscriptions/3c23ba49-ee04-4a66-80e2-3ebffcd96c26/resourceGroups/copilot-credits-rg/providers/Microsoft.PowerPlatform/accounts/coworkPOCUsers",
-              "subscriptionName": "AVD Production",
-              "resourceGroup": "copilot-credits-rg",
-              "service": "Microsoft Copilot Studio",
-              "region": "uaecentral"
             },
             {
               "cost": 2183.46,
@@ -856,7 +860,19 @@
               "region": "uaenorth"
             },
             {
-              "cost": 2069.19,
+              "cost": 1905.04,
+              "clientKey": "etihad",
+              "clientName": "Etihad Airways",
+              "month": "2026-11",
+              "resourceName": "aif-zella-stage",
+              "resourceId": "/subscriptions/c5c57929-d1ad-4348-a764-f405b945819f/resourceGroups/rg-zella-stage/providers/Microsoft.CognitiveServices/accounts/aif-zella-stage",
+              "subscriptionName": "EVS PreProd",
+              "resourceGroup": "rg-zella-stage",
+              "service": "SaaS",
+              "region": "All Regions"
+            },
+            {
+              "cost": 1678.95,
               "clientKey": "etihad",
               "clientName": "Etihad Airways",
               "month": "2026-11",
@@ -866,27 +882,15 @@
               "resourceGroup": "Unassigned",
               "service": "GitHub",
               "region": "EastUS"
-            },
-            {
-              "cost": 1936.89,
-              "clientKey": "etihad",
-              "clientName": "Etihad Airways",
-              "month": "2026-11",
-              "resourceName": "foundry-prod-ai-cp-uaen-02",
-              "resourceId": "/subscriptions/cb6adc14-ada8-4530-ae32-cca4503b33c5/resourceGroups/rg-aicp-uaenorth/providers/Microsoft.CognitiveServices/accounts/foundry-prod-ai-cp-uaen-02",
-              "subscriptionName": "Conversation Platform - PROD",
-              "resourceGroup": "rg-aicp-uaenorth",
-              "service": "SaaS",
-              "region": "All Regions"
             }
           ]
         }
       },
       "summary": {
-        "totalCost": 281943.9,
+        "totalCost": 282874.06,
         "subscriptionCount": 48,
-        "resourceGroupCount": 969,
-        "resourceCount": 214233
+        "resourceGroupCount": 968,
+        "resourceCount": 220852
       },
       "monthList": [
         "2026-11"
@@ -894,223 +898,223 @@
       "costByClient": [
         {
           "name": "Etihad Airways",
-          "cost": 281943.9
+          "cost": 282874.06
         }
       ],
       "costByMonth": [
         {
           "name": "2026-11",
-          "cost": 281943.9
+          "cost": 282874.06
         }
       ],
       "costBySubscription": [
         {
           "name": "EDP2 PROD",
-          "cost": 133393.6
+          "cost": 134364.29
         },
         {
           "name": "Spoke_EY_Digital",
-          "cost": 35964.28
+          "cost": 35723.03
         },
         {
           "name": "Connected Ops",
-          "cost": 33981.63
+          "cost": 34198.65
         },
         {
           "name": "Amadeus Data Platform",
-          "cost": 24824.24
+          "cost": 25264.22
         },
         {
           "name": "EDP2 PPE",
-          "cost": 8182.48
+          "cost": 8336.36
         },
         {
           "name": "AI Hub - PPE",
-          "cost": 7568.28
+          "cost": 7372.12
         },
         {
           "name": "Dev_Test_EY_Digital",
-          "cost": 6020.99
-        },
-        {
-          "name": "PPE_Spoke_EY_Digital",
-          "cost": 4716.2
+          "cost": 5851.54
         },
         {
           "name": "Conversation Platform - PROD",
-          "cost": 4324.84
+          "cost": 5613.5
         },
         {
-          "name": "AVD Production",
-          "cost": 2609.11
+          "name": "PPE_Spoke_EY_Digital",
+          "cost": 4560.09
         },
         {
           "name": "AI HUB",
-          "cost": 2417.06
+          "cost": 2509.68
         },
         {
-          "name": "Source Code Management",
-          "cost": 2069.19
-        },
-        {
-          "name": "Managed File Transfer Prod",
-          "cost": 1933.21
-        },
-        {
-          "name": "Connected OPS PPE",
-          "cost": 1682.37
+          "name": "EVS PreProd",
+          "cost": 2196.07
         },
         {
           "name": "Hub_EY_Digital",
-          "cost": 1147.12
+          "cost": 1799.72
         },
         {
-          "name": "SecOps Azure LogsToQRadar",
-          "cost": 1128.65
+          "name": "Source Code Management",
+          "cost": 1678.95
+        },
+        {
+          "name": "AVD Production",
+          "cost": 1626.36
+        },
+        {
+          "name": "Managed File Transfer Prod",
+          "cost": 1426.6
+        },
+        {
+          "name": "Connected OPS PPE",
+          "cost": 1017.07
         },
         {
           "name": "FPR production",
-          "cost": 1057.25
+          "cost": 1014.02
         },
         {
-          "name": "Landing Zone",
-          "cost": 994.86
+          "name": "SecOps Azure LogsToQRadar",
+          "cost": 909.58
         },
         {
           "name": "Crew PDA (F2O)",
-          "cost": 970.51
+          "cost": 881.83
         },
         {
-          "name": "Cargo PROD Azure Subscription",
-          "cost": 805.54
+          "name": "Landing Zone",
+          "cost": 873.87
         },
         {
           "name": "SecurityOperations Azure QRadar Inegration",
-          "cost": 672.56
+          "cost": 664.17
         },
         {
           "name": "Landing Zone PPE",
-          "cost": 664.94
-        },
-        {
-          "name": "Managed File Transfer PPE",
-          "cost": 563.04
+          "cost": 632.07
         },
         {
           "name": "Crew PDA (F2O) - PPE",
-          "cost": 559.87
+          "cost": 493.32
         },
         {
-          "name": "EVS Production",
-          "cost": 499.2
+          "name": "BCG-DM-PPE",
+          "cost": 447.9
+        },
+        {
+          "name": "Cargo PROD Azure Subscription",
+          "cost": 445.65
         }
       ],
       "costByService": [
         {
           "name": "Storage",
-          "cost": 80624.78
+          "cost": 83955.9
         },
         {
           "name": "SaaS",
-          "cost": 64496.76
+          "cost": 67495.35
         },
         {
           "name": "Virtual Machines",
-          "cost": 49744.4
+          "cost": 47869.39
         },
         {
           "name": "Azure Synapse Analytics",
-          "cost": 22460.23
+          "cost": 22453.56
         },
         {
           "name": "Microsoft Fabric",
-          "cost": 22135.94
+          "cost": 22135.78
         },
         {
           "name": "Azure Cosmos DB",
-          "cost": 10670.49
+          "cost": 10347.82
         },
         {
           "name": "API Management",
-          "cost": 3114.02
-        },
-        {
-          "name": "Azure Database for PostgreSQL",
-          "cost": 2579.83
-        },
-        {
-          "name": "Virtual Network",
-          "cost": 2551.5
-        },
-        {
-          "name": "Microsoft Copilot Studio",
-          "cost": 2510.47
+          "cost": 3067.86
         },
         {
           "name": "Log Analytics",
-          "cost": 2494.53
+          "cost": 2623.92
         },
         {
-          "name": "GitHub",
-          "cost": 2132.46
+          "name": "Azure Database for PostgreSQL",
+          "cost": 2576.35
         },
         {
-          "name": "Azure Data Factory v2",
-          "cost": 1825.73
-        },
-        {
-          "name": "Redis Cache",
-          "cost": 1633.38
+          "name": "Virtual Network",
+          "cost": 2075.61
         },
         {
           "name": "Azure App Service",
-          "cost": 1585.16
+          "cost": 1763.46
+        },
+        {
+          "name": "GitHub",
+          "cost": 1742.22
+        },
+        {
+          "name": "Redis Cache",
+          "cost": 1580.72
+        },
+        {
+          "name": "Microsoft Copilot Studio",
+          "cost": 1516.24
+        },
+        {
+          "name": "Azure Data Factory v2",
+          "cost": 1391.9
         },
         {
           "name": "Load Balancer",
-          "cost": 1494.13
-        },
-        {
-          "name": "Event Hubs",
-          "cost": 1350.91
+          "cost": 1305.79
         },
         {
           "name": "Application Gateway",
-          "cost": 1350.43
-        },
-        {
-          "name": "Bandwidth",
-          "cost": 764.81
-        },
-        {
-          "name": "Azure Bastion",
-          "cost": 694.6
-        },
-        {
-          "name": "Backup",
-          "cost": 667.22
+          "cost": 1121.29
         },
         {
           "name": "Foundry Models",
-          "cost": 656.07
+          "cost": 893.49
+        },
+        {
+          "name": "Event Hubs",
+          "cost": 780.04
+        },
+        {
+          "name": "Bandwidth",
+          "cost": 672.61
+        },
+        {
+          "name": "Azure Bastion",
+          "cost": 637.99
+        },
+        {
+          "name": "Azure DDOS Protection",
+          "cost": 476.81
         },
         {
           "name": "Azure Front Door Service",
-          "cost": 549.83
+          "cost": 463.75
         },
         {
-          "name": "Azure Container Apps",
-          "cost": 387.31
+          "name": "Azure DevOps",
+          "cost": 459.83
         },
         {
-          "name": "Azure Cognitive Search",
-          "cost": 362.23
+          "name": "Backup",
+          "cost": 448.11
         }
       ],
       "costByResourceGroup": [
         {
           "name": "Unassigned",
-          "cost": 149794.0
+          "cost": 149560.77
         },
         {
           "name": "ComplexEventProcessingMonthlyBilling",
@@ -1122,97 +1126,97 @@
         },
         {
           "name": "rg-edp-prod-data-storage-platform",
-          "cost": 7794.45
+          "cost": 11221.17
         },
         {
           "name": "rg-aicp-uaenorth",
-          "cost": 3134.12
+          "cost": 4645.97
         },
         {
           "name": "DATABRICKS-RG-AZDB-EDM-UC-PROD-UAENORTH-QY3FIRUAEXHBI",
-          "cost": 2724.85
-        },
-        {
-          "name": "rg-aics",
-          "cost": 2595.82
-        },
-        {
-          "name": "copilot-credits-rg",
-          "cost": 2510.47
+          "cost": 2521.61
         },
         {
           "name": "rg-edp-cops-prod-realtime-ingest-process-platform",
-          "cost": 2273.73
+          "cost": 2399.4
+        },
+        {
+          "name": "rg-aics",
+          "cost": 2339.8
         },
         {
           "name": "rg-aicp",
-          "cost": 2233.25
-        },
-        {
-          "name": "rg-edp-prod-data-serving-platform",
-          "cost": 1961.94
+          "cost": 2265.44
         },
         {
           "name": "central-infosec-ms-weu",
-          "cost": 1553.68
+          "cost": 2119.93
         },
         {
-          "name": "RG-MFT-PROD-INGEST",
-          "cost": 1526.85
+          "name": "rg-zella-stage",
+          "cost": 1992.48
         },
         {
-          "name": "DATABRICKS-RG-AZDB-EDP-PROD-UAENORTH-BODBWEMHHFHVM",
-          "cost": 1093.72
+          "name": "copilot-credits-rg",
+          "cost": 1516.24
         },
         {
-          "name": "DATABRICKS-RG-AZDB-EDPPROD-COPS-UAENORTH-YR5GMPTO4HLYM",
-          "cost": 1066.34
-        },
-        {
-          "name": "rg-edp-prod-cbi-data-storage-platform",
-          "cost": 947.36
-        },
-        {
-          "name": "DATABRICKS-MRG-AZDB-EDP-CBI-PROD-UAENORTH",
-          "cost": 936.85
-        },
-        {
-          "name": "proded-eymobile-resources",
-          "cost": 905.24
-        },
-        {
-          "name": "rg-edp-prod-data-ingest-platform",
-          "cost": 852.96
-        },
-        {
-          "name": "rg-prod-ai-contact-center-intelligence",
-          "cost": 822.33
+          "name": "rg-edp-prod-data-serving-platform",
+          "cost": 1466.89
         },
         {
           "name": "RG-EDP-DATA-SERVING-TABLEAU-PLATFORM",
-          "cost": 820.19
-        },
-        {
-          "name": "rg-guestvalue-data-ingest-process-platform",
-          "cost": 780.49
-        },
-        {
-          "name": "DATABRICKS-RG-AZDB-EDP-PROD-UAENORTH-REVENUEMGMT-GAXKD7IJGK5KW",
-          "cost": 760.33
+          "cost": 1214.48
         },
         {
           "name": "rg-uaen-prod-1a_ingest_analytics-cmg",
-          "cost": 750.99
+          "cost": 1209.16
+        },
+        {
+          "name": "RG-MFT-PROD-INGEST",
+          "cost": 1164.75
+        },
+        {
+          "name": "DATABRICKS-RG-AZDB-EDPPROD-COPS-UAENORTH-YR5GMPTO4HLYM",
+          "cost": 1010.74
         },
         {
           "name": "DATABRICKS-RG-AZDB-EDP-GUESTVALUE-PROD-UAENORTH-FOMFDKNVWQYTK",
-          "cost": 746.85
+          "cost": 998.8
+        },
+        {
+          "name": "DATABRICKS-RG-AZDB-EDP-PROD-UAENORTH-BODBWEMHHFHVM",
+          "cost": 902.14
+        },
+        {
+          "name": "rg-prod-ai-contact-center-intelligence",
+          "cost": 895.82
+        },
+        {
+          "name": "rg-prod-cops-weu",
+          "cost": 777.85
+        },
+        {
+          "name": "proded-eymobile-resources",
+          "cost": 771.49
+        },
+        {
+          "name": "ey-uaenor-hub-rg",
+          "cost": 741.07
+        },
+        {
+          "name": "DATABRICKS-MRG-AZDB-EDP-CBI-PROD-UAENORTH",
+          "cost": 707.52
+        },
+        {
+          "name": "rg-edm-prod-data-platform",
+          "cost": 641.58
         }
       ],
       "costByRegion": [
         {
           "name": "uaenorth",
-          "cost": 163529.68
+          "cost": 162839.91
         },
         {
           "name": "Unassigned",
@@ -1220,67 +1224,67 @@
         },
         {
           "name": "westeurope",
-          "cost": 19410.85
+          "cost": 19431.53
         },
         {
           "name": "northeurope",
-          "cost": 14088.34
+          "cost": 14326.01
         },
         {
           "name": "All Regions",
-          "cost": 8006.7
+          "cost": 10904.45
         },
         {
           "name": "uaecentral",
-          "cost": 3496.2
-        },
-        {
-          "name": "EastUS",
-          "cost": 2175.05
+          "cost": 2400.24
         },
         {
           "name": "swedencentral",
-          "cost": 1834.84
+          "cost": 1820.1
+        },
+        {
+          "name": "EastUS",
+          "cost": 1785.91
         },
         {
           "name": "EastUS2",
-          "cost": 286.27
+          "cost": 294.95
         },
         {
           "name": "WestUS",
-          "cost": 158.55
+          "cost": 104.06
         },
         {
           "name": "southindia",
-          "cost": 50.52
+          "cost": 60.27
         },
         {
           "name": "southeastasia",
-          "cost": 43.72
-        },
-        {
-          "name": "westus2",
-          "cost": 35.03
+          "cost": 44.25
         },
         {
           "name": "uksouth",
-          "cost": 24.95
+          "cost": 31.55
+        },
+        {
+          "name": "westus2",
+          "cost": 20.3
         },
         {
           "name": "CentralUS",
-          "cost": 14.29
+          "cost": 15.79
         },
         {
           "name": "NorthCentralUs",
-          "cost": 8.96
+          "cost": 15.08
         },
         {
           "name": "eastasia",
-          "cost": 4.01
+          "cost": 3.73
         },
         {
           "name": "centralindia",
-          "cost": 0.06
+          "cost": 0.04
         },
         {
           "name": "canadaeast",
@@ -1306,115 +1310,119 @@
       "dailyTrend": [
         {
           "date": "2026-11-01",
-          "cost": 20454.25
+          "cost": 14404.26
         },
         {
           "date": "2026-11-02",
-          "cost": 5946.87
+          "cost": 664.37
         },
         {
           "date": "2026-11-03",
-          "cost": 5973.64
+          "cost": 8911.39
         },
         {
           "date": "2026-11-04",
-          "cost": 6488.65
+          "cost": 11327.14
         },
         {
           "date": "2026-11-05",
-          "cost": 0.0
+          "cost": 4064.77
         },
         {
           "date": "2026-11-06",
-          "cost": 25236.41
+          "cost": 27718.92
         },
         {
           "date": "2026-11-07",
-          "cost": 1638.92
+          "cost": 2415.08
         },
         {
           "date": "2026-11-08",
-          "cost": 4280.41
+          "cost": 322.84
         },
         {
           "date": "2026-11-09",
-          "cost": 380.64
+          "cost": 3074.05
         },
         {
           "date": "2026-11-10",
-          "cost": 4685.49
+          "cost": 2296.04
         },
         {
           "date": "2026-11-11",
-          "cost": 3162.24
+          "cost": 5618.7
         },
         {
           "date": "2026-11-12",
-          "cost": 3984.23
+          "cost": 1838.49
         },
         {
           "date": "2026-11-13",
-          "cost": 12833.44
+          "cost": 7419.55
         },
         {
           "date": "2026-11-14",
-          "cost": 6232.54
+          "cost": 4587.77
         },
         {
           "date": "2026-11-15",
-          "cost": 32137.0
+          "cost": 33649.39
         },
         {
           "date": "2026-11-16",
-          "cost": 4098.94
+          "cost": 1260.98
         },
         {
           "date": "2026-11-17",
-          "cost": 8076.82
+          "cost": 1552.73
         },
         {
           "date": "2026-11-18",
-          "cost": 7348.52
+          "cost": 1984.6
         },
         {
           "date": "2026-11-19",
-          "cost": 9486.72
+          "cost": 14011.1
         },
         {
           "date": "2026-11-20",
-          "cost": 0.0
+          "cost": 4201.87
         },
         {
           "date": "2026-11-21",
-          "cost": 94775.97
+          "cost": 95485.72
         },
         {
           "date": "2026-11-22",
-          "cost": 6848.47
+          "cost": 13096.5
         },
         {
           "date": "2026-11-23",
-          "cost": 0.0
+          "cost": 1197.37
         },
         {
           "date": "2026-11-24",
-          "cost": 0.0
+          "cost": 3875.4
         },
         {
           "date": "2026-11-25",
-          "cost": 0.0
+          "cost": 9808.86
         },
         {
           "date": "2026-11-26",
-          "cost": 6567.96
+          "cost": 783.23
         },
         {
           "date": "2026-11-27",
-          "cost": 0.0
+          "cost": 3741.84
         },
         {
           "date": "2026-11-28",
-          "cost": 11305.76
+          "cost": 1062.3
+        },
+        {
+          "date": "2026-11-29",
+          "cost": 2498.77
         }
       ],
       "topResources": [
@@ -1479,6 +1487,18 @@
           "region": "uaenorth"
         },
         {
+          "cost": 11212.42,
+          "clientKey": "etihad",
+          "clientName": "Etihad Airways",
+          "month": "2026-11",
+          "resourceName": "stedpprod",
+          "resourceId": "/subscriptions/8222ce10-b482-4ac7-9874-73177da43423/resourceGroups/rg-edp-prod-data-storage-platform/providers/Microsoft.Storage/storageAccounts/stedpprod",
+          "subscriptionName": "EDP2 PROD",
+          "resourceGroup": "rg-edp-prod-data-storage-platform",
+          "service": "Storage",
+          "region": "uaenorth"
+        },
+        {
           "cost": 8949.5,
           "clientKey": "etihad",
           "clientName": "Etihad Airways",
@@ -1491,24 +1511,12 @@
           "region": "northeurope"
         },
         {
-          "cost": 7785.01,
-          "clientKey": "etihad",
-          "clientName": "Etihad Airways",
-          "month": "2026-11",
-          "resourceName": "stedpprod",
-          "resourceId": "/subscriptions/8222ce10-b482-4ac7-9874-73177da43423/resourceGroups/rg-edp-prod-data-storage-platform/providers/Microsoft.Storage/storageAccounts/stedpprod",
-          "subscriptionName": "EDP2 PROD",
-          "resourceGroup": "rg-edp-prod-data-storage-platform",
-          "service": "Storage",
-          "region": "uaenorth"
-        },
-        {
           "cost": 6324.48,
           "clientKey": "etihad",
           "clientName": "Etihad Airways",
           "month": "2026-11",
           "resourceName": "",
-          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/676f6972-5034-4136-abfe-4fcdf4bfc693/reservations/",
+          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/87017537-77e5-4c01-8d4f-9c48c3944391/reservations/",
           "subscriptionName": "EDP2 PROD",
           "resourceGroup": "Unassigned",
           "service": "Microsoft Fabric",
@@ -1520,7 +1528,7 @@
           "clientName": "Etihad Airways",
           "month": "2026-11",
           "resourceName": "",
-          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/87017537-77e5-4c01-8d4f-9c48c3944391/reservations/",
+          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/676f6972-5034-4136-abfe-4fcdf4bfc693/reservations/",
           "subscriptionName": "EDP2 PROD",
           "resourceGroup": "Unassigned",
           "service": "Microsoft Fabric",
@@ -1537,6 +1545,18 @@
           "resourceGroup": "Unassigned",
           "service": "Virtual Machines",
           "region": "uaenorth"
+        },
+        {
+          "cost": 3578.22,
+          "clientKey": "etihad",
+          "clientName": "Etihad Airways",
+          "month": "2026-11",
+          "resourceName": "foundry-prod-ai-cp-uaen-02",
+          "resourceId": "/subscriptions/cb6adc14-ada8-4530-ae32-cca4503b33c5/resourceGroups/rg-aicp-uaenorth/providers/Microsoft.CognitiveServices/accounts/foundry-prod-ai-cp-uaen-02",
+          "subscriptionName": "Conversation Platform - PROD",
+          "resourceGroup": "rg-aicp-uaenorth",
+          "service": "SaaS",
+          "region": "All Regions"
         },
         {
           "cost": 3326.41,
@@ -1580,7 +1600,7 @@
           "clientName": "Etihad Airways",
           "month": "2026-11",
           "resourceName": "",
-          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/d2707216-19a1-45ec-9d07-46a136d9fb93/reservations/",
+          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/1cd90b6c-2dde-4580-8236-2569c820bca1/reservations/",
           "subscriptionName": "EDP2 PROD",
           "resourceGroup": "Unassigned",
           "service": "Microsoft Fabric",
@@ -1592,7 +1612,7 @@
           "clientName": "Etihad Airways",
           "month": "2026-11",
           "resourceName": "",
-          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/1cd90b6c-2dde-4580-8236-2569c820bca1/reservations/",
+          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/d2707216-19a1-45ec-9d07-46a136d9fb93/reservations/",
           "subscriptionName": "EDP2 PROD",
           "resourceGroup": "Unassigned",
           "service": "Microsoft Fabric",
@@ -1659,7 +1679,7 @@
           "region": "westeurope"
         },
         {
-          "cost": 2562.95,
+          "cost": 2328.6,
           "clientKey": "etihad",
           "clientName": "Etihad Airways",
           "month": "2026-11",
@@ -1669,18 +1689,6 @@
           "resourceGroup": "rg-aics",
           "service": "SaaS",
           "region": "All Regions"
-        },
-        {
-          "cost": 2222.3,
-          "clientKey": "etihad",
-          "clientName": "Etihad Airways",
-          "month": "2026-11",
-          "resourceName": "coworkPOCUsers",
-          "resourceId": "/subscriptions/3c23ba49-ee04-4a66-80e2-3ebffcd96c26/resourceGroups/copilot-credits-rg/providers/Microsoft.PowerPlatform/accounts/coworkPOCUsers",
-          "subscriptionName": "AVD Production",
-          "resourceGroup": "copilot-credits-rg",
-          "service": "Microsoft Copilot Studio",
-          "region": "uaecentral"
         },
         {
           "cost": 2183.46,
@@ -1695,7 +1703,19 @@
           "region": "uaenorth"
         },
         {
-          "cost": 2069.19,
+          "cost": 1905.04,
+          "clientKey": "etihad",
+          "clientName": "Etihad Airways",
+          "month": "2026-11",
+          "resourceName": "aif-zella-stage",
+          "resourceId": "/subscriptions/c5c57929-d1ad-4348-a764-f405b945819f/resourceGroups/rg-zella-stage/providers/Microsoft.CognitiveServices/accounts/aif-zella-stage",
+          "subscriptionName": "EVS PreProd",
+          "resourceGroup": "rg-zella-stage",
+          "service": "SaaS",
+          "region": "All Regions"
+        },
+        {
+          "cost": 1678.95,
           "clientKey": "etihad",
           "clientName": "Etihad Airways",
           "month": "2026-11",
@@ -1705,18 +1725,6 @@
           "resourceGroup": "Unassigned",
           "service": "GitHub",
           "region": "EastUS"
-        },
-        {
-          "cost": 1936.89,
-          "clientKey": "etihad",
-          "clientName": "Etihad Airways",
-          "month": "2026-11",
-          "resourceName": "foundry-prod-ai-cp-uaen-02",
-          "resourceId": "/subscriptions/cb6adc14-ada8-4530-ae32-cca4503b33c5/resourceGroups/rg-aicp-uaenorth/providers/Microsoft.CognitiveServices/accounts/foundry-prod-ai-cp-uaen-02",
-          "subscriptionName": "Conversation Platform - PROD",
-          "resourceGroup": "rg-aicp-uaenorth",
-          "service": "SaaS",
-          "region": "All Regions"
         }
       ]
     },
@@ -1725,14 +1733,14 @@
       "name": "DIFC",
       "prefix": "difc/",
       "status": "Loaded",
-      "sourceBlob": "difc/difc-dashboard-actual-cost/20261101-20261130/f68b0956-7605-40a9-8cbf-e7de2a1a76c7/part_0_0001.csv",
+      "sourceBlob": "difc/difc-dashboard-actual-cost/20261101-20261130/78a8b908-40db-40f0-96b9-65b89a77b7a5/part_0_0001.csv",
       "months": {
         "2026-11": {
           "summary": {
-            "totalCost": 42589.87,
+            "totalCost": 43439.04,
             "subscriptionCount": 9,
-            "resourceGroupCount": 159,
-            "resourceCount": 1437
+            "resourceGroupCount": 162,
+            "resourceCount": 1731
           },
           "monthList": [
             "2026-11"
@@ -1740,19 +1748,19 @@
           "costByClient": [
             {
               "name": "DIFC",
-              "cost": 42589.87
+              "cost": 43439.04
             }
           ],
           "costByMonth": [
             {
               "name": "2026-11",
-              "cost": 42589.87
+              "cost": 43439.04
             }
           ],
           "costBySubscription": [
             {
               "name": "Digital",
-              "cost": 18167.63
+              "cost": 18569.69
             },
             {
               "name": "Copilot Cowork",
@@ -1760,23 +1768,23 @@
             },
             {
               "name": "InfoSEC-SOC",
-              "cost": 5997.98
+              "cost": 6160.55
             },
             {
               "name": "Enterprise Application BI",
-              "cost": 4085.04
+              "cost": 4105.01
             },
             {
               "name": "Digital Dev/Test",
-              "cost": 3857.83
+              "cost": 3997.0
             },
             {
               "name": "Az Network",
-              "cost": 3363.61
+              "cost": 3486.91
             },
             {
               "name": "Enterprise Application Dev/Test",
-              "cost": 73.01
+              "cost": 75.12
             },
             {
               "name": "Communication",
@@ -1790,7 +1798,7 @@
           "costByService": [
             {
               "name": "Foundry Models",
-              "cost": 8735.45
+              "cost": 8809.22
             },
             {
               "name": "Microsoft Copilot Studio",
@@ -1798,95 +1806,95 @@
             },
             {
               "name": "Azure App Service",
-              "cost": 3680.54
+              "cost": 3815.19
             },
             {
               "name": "Virtual Machines",
-              "cost": 3162.12
+              "cost": 3276.84
             },
             {
               "name": "Azure Synapse Analytics",
-              "cost": 2889.56
-            },
-            {
-              "name": "Foundry Tools",
-              "cost": 2249.66
+              "cost": 2897.33
             },
             {
               "name": "SQL Database",
-              "cost": 2196.77
+              "cost": 2285.74
+            },
+            {
+              "name": "Foundry Tools",
+              "cost": 2252.89
             },
             {
               "name": "Storage",
-              "cost": 2065.55
+              "cost": 2140.59
             },
             {
               "name": "Virtual Network",
-              "cost": 1624.45
+              "cost": 1685.11
             },
             {
               "name": "Azure Database for PostgreSQL",
-              "cost": 1042.96
+              "cost": 1081.23
             },
             {
               "name": "Microsoft Graph data connect",
-              "cost": 1041.0
+              "cost": 1048.5
             },
             {
               "name": "Log Analytics",
-              "cost": 932.77
+              "cost": 963.2
             },
             {
               "name": "Azure Firewall",
-              "cost": 846.09
+              "cost": 876.66
             },
             {
               "name": "Azure Cosmos DB",
-              "cost": 493.64
+              "cost": 511.76
             },
             {
               "name": "Virtual Machines Licenses",
-              "cost": 490.24
+              "cost": 508.24
             },
             {
               "name": "Application Gateway",
-              "cost": 436.72
+              "cost": 452.68
             },
             {
               "name": "Container Registry",
-              "cost": 371.28
+              "cost": 384.79
             },
             {
               "name": "Azure Front Door Service",
-              "cost": 355.36
+              "cost": 368.3
             },
             {
               "name": "SignalR",
-              "cost": 285.57
+              "cost": 296.4
             },
             {
               "name": "Redis Cache",
-              "cost": 252.12
-            },
-            {
-              "name": "Azure Database for MySQL",
-              "cost": 249.76
+              "cost": 261.48
             },
             {
               "name": "Azure Bastion",
-              "cost": 249.29
+              "cost": 258.41
+            },
+            {
+              "name": "Azure Database for MySQL",
+              "cost": 258.3
             },
             {
               "name": "Azure DevOps",
-              "cost": 247.32
+              "cost": 255.29
             },
             {
               "name": "Functions",
-              "cost": 192.12
+              "cost": 197.49
             },
             {
               "name": "Azure DDOS Protection",
-              "cost": 178.83
+              "cost": 185.37
             }
           ],
           "costByResourceGroup": [
@@ -1896,11 +1904,11 @@
             },
             {
               "name": "IS_Foundry",
-              "cost": 3503.4
+              "cost": 3573.21
             },
             {
               "name": "rg-compliancesentinel",
-              "cost": 2558.18
+              "cost": 2569.63
             },
             {
               "name": "rg-lens",
@@ -1908,93 +1916,93 @@
             },
             {
               "name": "PRODUCTION",
-              "cost": 2002.27
+              "cost": 2006.25
             },
             {
               "name": "rg-net01",
-              "cost": 1731.33
+              "cost": 1794.71
             },
             {
               "name": "rg-govservices",
-              "cost": 1651.63
+              "cost": 1667.6
             },
             {
               "name": "rg-aiprospecting",
-              "cost": 1352.11
+              "cost": 1402.0
             },
             {
               "name": "rg-spaces",
-              "cost": 1321.63
+              "cost": 1369.23
             },
             {
               "name": "rg-intelligenceonboarding",
-              "cost": 1276.35
+              "cost": 1284.34
             },
             {
               "name": "rg-venuebooking",
-              "cost": 1231.77
-            },
-            {
-              "name": "production",
-              "cost": 1062.0
+              "cost": 1277.84
             },
             {
               "name": "RG-PAM",
-              "cost": 1045.17
+              "cost": 1083.52
             },
             {
-              "name": "Production",
-              "cost": 907.29
+              "name": "production",
+              "cost": 1070.27
             },
             {
               "name": "MC_RG-MAGONEAI_MAGONEAI-AKS_UAENORTH",
-              "cost": 895.1
+              "cost": 927.91
+            },
+            {
+              "name": "Production",
+              "cost": 912.05
             },
             {
               "name": "MC_RG-THREATREAPER_AKS-THREATREAPER_UAENORTH",
-              "cost": 726.83
+              "cost": 753.5
             },
             {
               "name": "rg-tenex-dev",
-              "cost": 702.87
+              "cost": 728.7
             },
             {
               "name": "difc-prod-rg",
-              "cost": 592.08
+              "cost": 613.26
             },
             {
               "name": "RG-COMMV01",
-              "cost": 548.66
+              "cost": 568.78
             },
             {
               "name": "rg-tenex",
-              "cost": 525.48
+              "cost": 545.06
             },
             {
               "name": "rg-spaces-stg",
-              "cost": 434.56
+              "cost": 450.21
             },
             {
               "name": "rg-venuebooking-stg",
-              "cost": 419.58
+              "cost": 434.97
             },
             {
               "name": "rg-bpla",
-              "cost": 408.92
+              "cost": 423.92
             },
             {
               "name": "RG-AIPROSPECTING",
-              "cost": 386.17
+              "cost": 400.54
             },
             {
               "name": "rg-MagOneAI",
-              "cost": 355.3
+              "cost": 368.27
             }
           ],
           "costByRegion": [
             {
               "name": "uaenorth",
-              "cost": 34795.57
+              "cost": 35617.46
             },
             {
               "name": "uaecentral",
@@ -2002,15 +2010,15 @@
             },
             {
               "name": "All Regions",
-              "cost": 402.16
+              "cost": 416.91
             },
             {
               "name": "CentralUS",
-              "cost": 250.86
+              "cost": 259.55
             },
             {
               "name": "eastasia",
-              "cost": 26.32
+              "cost": 26.97
             },
             {
               "name": "Unassigned",
@@ -2018,23 +2026,23 @@
             },
             {
               "name": "EastUS2",
-              "cost": 13.47
+              "cost": 14.19
             },
             {
               "name": "westeurope",
-              "cost": 11.6
+              "cost": 12.62
             },
             {
               "name": "northeurope",
-              "cost": 11.11
+              "cost": 11.47
             },
             {
               "name": "EastUS",
-              "cost": 10.27
+              "cost": 10.63
             },
             {
               "name": "westus3",
-              "cost": 3.54
+              "cost": 4.26
             },
             {
               "name": "Europe",
@@ -2042,7 +2050,7 @@
             },
             {
               "name": "WestUS",
-              "cost": 0.11
+              "cost": 0.12
             },
             {
               "name": "westus2",
@@ -2124,11 +2132,11 @@
             },
             {
               "date": "2026-11-19",
-              "cost": 1591.32
+              "cost": 1592.33
             },
             {
               "date": "2026-11-20",
-              "cost": 1612.29
+              "cost": 1613.34
             },
             {
               "date": "2026-11-21",
@@ -2140,11 +2148,11 @@
             },
             {
               "date": "2026-11-23",
-              "cost": 1353.56
+              "cost": 1354.25
             },
             {
               "date": "2026-11-24",
-              "cost": 1967.19
+              "cost": 1968.18
             },
             {
               "date": "2026-11-25",
@@ -2156,11 +2164,15 @@
             },
             {
               "date": "2026-11-27",
-              "cost": 2086.45
+              "cost": 2086.46
             },
             {
               "date": "2026-11-28",
-              "cost": 545.03
+              "cost": 1164.68
+            },
+            {
+              "date": "2026-11-29",
+              "cost": 225.76
             }
           ],
           "topResources": [
@@ -2177,7 +2189,7 @@
               "region": "uaecentral"
             },
             {
-              "cost": 3493.47,
+              "cost": 3563.28,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2201,7 +2213,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 1993.4,
+              "cost": 1997.33,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2225,7 +2237,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 1041.0,
+              "cost": 1048.5,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2237,7 +2249,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 867.36,
+              "cost": 898.48,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2245,11 +2257,11 @@
               "resourceId": "/subscriptions/4204181e-c92a-4d8d-962d-639104a033dc/resourcegroups/rg-net01/providers/microsoft.network/azurefirewalls/hub-fw01",
               "subscriptionName": "Az Network",
               "resourceGroup": "rg-net01",
-              "service": "Bandwidth",
+              "service": "Virtual Network",
               "region": "uaenorth"
             },
             {
-              "cost": 837.26,
+              "cost": 839.95,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2261,7 +2273,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 836.2,
+              "cost": 839.47,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2273,7 +2285,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 820.53,
+              "cost": 821.83,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2297,7 +2309,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 621.69,
+              "cost": 644.52,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2309,7 +2321,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 519.92,
+              "cost": 521.79,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2321,7 +2333,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 474.33,
+              "cost": 490.85,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2329,11 +2341,11 @@
               "resourceId": "/subscriptions/4204181e-c92a-4d8d-962d-639104a033dc/resourcegroups/rg-net01/providers/microsoft.network/applicationgateways/hub-agw01",
               "subscriptionName": "Az Network",
               "resourceGroup": "rg-net01",
-              "service": "Bandwidth",
+              "service": "Application Gateway",
               "region": "uaenorth"
             },
             {
-              "cost": 459.81,
+              "cost": 475.96,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2345,7 +2357,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 362.44,
+              "cost": 375.73,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2357,7 +2369,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 362.41,
+              "cost": 375.7,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2369,7 +2381,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 342.84,
+              "cost": 355.42,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2381,7 +2393,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 307.37,
+              "cost": 318.65,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2393,7 +2405,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 305.62,
+              "cost": 316.84,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2405,7 +2417,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 305.31,
+              "cost": 316.52,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2417,7 +2429,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 305.05,
+              "cost": 316.25,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2429,7 +2441,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 302.71,
+              "cost": 314.47,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2441,7 +2453,7 @@
               "region": "uaenorth"
             },
             {
-              "cost": 292.84,
+              "cost": 303.53,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
@@ -2453,25 +2465,25 @@
               "region": "All Regions"
             },
             {
-              "cost": 289.77,
+              "cost": 298.68,
               "clientKey": "difc",
               "clientName": "DIFC",
               "month": "2026-11",
-              "resourceName": "intelligent-onboarding-openai",
-              "resourceId": "/subscriptions/fa06ae09-354e-4f82-9ba9-a2ee31257ae7/resourceGroups/rg-intelligenceonboarding/providers/Microsoft.CognitiveServices/accounts/intelligent-onboarding-openai",
+              "resourceName": "pg-magoneai",
+              "resourceId": "/subscriptions/FA06AE09-354E-4F82-9BA9-A2EE31257AE7/resourceGroups/rg-MagOneAI/providers/Microsoft.DBforPostgreSQL/flexibleservers/pg-magoneai",
               "subscriptionName": "Digital",
-              "resourceGroup": "rg-intelligenceonboarding",
-              "service": "Foundry Models",
+              "resourceGroup": "rg-MagOneAI",
+              "service": "Azure Database for PostgreSQL",
               "region": "uaenorth"
             }
           ]
         }
       },
       "summary": {
-        "totalCost": 42589.87,
+        "totalCost": 43439.04,
         "subscriptionCount": 9,
-        "resourceGroupCount": 159,
-        "resourceCount": 1437
+        "resourceGroupCount": 162,
+        "resourceCount": 1731
       },
       "monthList": [
         "2026-11"
@@ -2479,19 +2491,19 @@
       "costByClient": [
         {
           "name": "DIFC",
-          "cost": 42589.87
+          "cost": 43439.04
         }
       ],
       "costByMonth": [
         {
           "name": "2026-11",
-          "cost": 42589.87
+          "cost": 43439.04
         }
       ],
       "costBySubscription": [
         {
           "name": "Digital",
-          "cost": 18167.63
+          "cost": 18569.69
         },
         {
           "name": "Copilot Cowork",
@@ -2499,23 +2511,23 @@
         },
         {
           "name": "InfoSEC-SOC",
-          "cost": 5997.98
+          "cost": 6160.55
         },
         {
           "name": "Enterprise Application BI",
-          "cost": 4085.04
+          "cost": 4105.01
         },
         {
           "name": "Digital Dev/Test",
-          "cost": 3857.83
+          "cost": 3997.0
         },
         {
           "name": "Az Network",
-          "cost": 3363.61
+          "cost": 3486.91
         },
         {
           "name": "Enterprise Application Dev/Test",
-          "cost": 73.01
+          "cost": 75.12
         },
         {
           "name": "Communication",
@@ -2529,7 +2541,7 @@
       "costByService": [
         {
           "name": "Foundry Models",
-          "cost": 8735.45
+          "cost": 8809.22
         },
         {
           "name": "Microsoft Copilot Studio",
@@ -2537,95 +2549,95 @@
         },
         {
           "name": "Azure App Service",
-          "cost": 3680.54
+          "cost": 3815.19
         },
         {
           "name": "Virtual Machines",
-          "cost": 3162.12
+          "cost": 3276.84
         },
         {
           "name": "Azure Synapse Analytics",
-          "cost": 2889.56
-        },
-        {
-          "name": "Foundry Tools",
-          "cost": 2249.66
+          "cost": 2897.33
         },
         {
           "name": "SQL Database",
-          "cost": 2196.77
+          "cost": 2285.74
+        },
+        {
+          "name": "Foundry Tools",
+          "cost": 2252.89
         },
         {
           "name": "Storage",
-          "cost": 2065.55
+          "cost": 2140.59
         },
         {
           "name": "Virtual Network",
-          "cost": 1624.45
+          "cost": 1685.11
         },
         {
           "name": "Azure Database for PostgreSQL",
-          "cost": 1042.96
+          "cost": 1081.23
         },
         {
           "name": "Microsoft Graph data connect",
-          "cost": 1041.0
+          "cost": 1048.5
         },
         {
           "name": "Log Analytics",
-          "cost": 932.77
+          "cost": 963.2
         },
         {
           "name": "Azure Firewall",
-          "cost": 846.09
+          "cost": 876.66
         },
         {
           "name": "Azure Cosmos DB",
-          "cost": 493.64
+          "cost": 511.76
         },
         {
           "name": "Virtual Machines Licenses",
-          "cost": 490.24
+          "cost": 508.24
         },
         {
           "name": "Application Gateway",
-          "cost": 436.72
+          "cost": 452.68
         },
         {
           "name": "Container Registry",
-          "cost": 371.28
+          "cost": 384.79
         },
         {
           "name": "Azure Front Door Service",
-          "cost": 355.36
+          "cost": 368.3
         },
         {
           "name": "SignalR",
-          "cost": 285.57
+          "cost": 296.4
         },
         {
           "name": "Redis Cache",
-          "cost": 252.12
-        },
-        {
-          "name": "Azure Database for MySQL",
-          "cost": 249.76
+          "cost": 261.48
         },
         {
           "name": "Azure Bastion",
-          "cost": 249.29
+          "cost": 258.41
+        },
+        {
+          "name": "Azure Database for MySQL",
+          "cost": 258.3
         },
         {
           "name": "Azure DevOps",
-          "cost": 247.32
+          "cost": 255.29
         },
         {
           "name": "Functions",
-          "cost": 192.12
+          "cost": 197.49
         },
         {
           "name": "Azure DDOS Protection",
-          "cost": 178.83
+          "cost": 185.37
         }
       ],
       "costByResourceGroup": [
@@ -2635,11 +2647,11 @@
         },
         {
           "name": "IS_Foundry",
-          "cost": 3503.4
+          "cost": 3573.21
         },
         {
           "name": "rg-compliancesentinel",
-          "cost": 2558.18
+          "cost": 2569.63
         },
         {
           "name": "rg-lens",
@@ -2647,93 +2659,93 @@
         },
         {
           "name": "PRODUCTION",
-          "cost": 2002.27
+          "cost": 2006.25
         },
         {
           "name": "rg-net01",
-          "cost": 1731.33
+          "cost": 1794.71
         },
         {
           "name": "rg-govservices",
-          "cost": 1651.63
+          "cost": 1667.6
         },
         {
           "name": "rg-aiprospecting",
-          "cost": 1352.11
+          "cost": 1402.0
         },
         {
           "name": "rg-spaces",
-          "cost": 1321.63
+          "cost": 1369.23
         },
         {
           "name": "rg-intelligenceonboarding",
-          "cost": 1276.35
+          "cost": 1284.34
         },
         {
           "name": "rg-venuebooking",
-          "cost": 1231.77
-        },
-        {
-          "name": "production",
-          "cost": 1062.0
+          "cost": 1277.84
         },
         {
           "name": "RG-PAM",
-          "cost": 1045.17
+          "cost": 1083.52
         },
         {
-          "name": "Production",
-          "cost": 907.29
+          "name": "production",
+          "cost": 1070.27
         },
         {
           "name": "MC_RG-MAGONEAI_MAGONEAI-AKS_UAENORTH",
-          "cost": 895.1
+          "cost": 927.91
+        },
+        {
+          "name": "Production",
+          "cost": 912.05
         },
         {
           "name": "MC_RG-THREATREAPER_AKS-THREATREAPER_UAENORTH",
-          "cost": 726.83
+          "cost": 753.5
         },
         {
           "name": "rg-tenex-dev",
-          "cost": 702.87
+          "cost": 728.7
         },
         {
           "name": "difc-prod-rg",
-          "cost": 592.08
+          "cost": 613.26
         },
         {
           "name": "RG-COMMV01",
-          "cost": 548.66
+          "cost": 568.78
         },
         {
           "name": "rg-tenex",
-          "cost": 525.48
+          "cost": 545.06
         },
         {
           "name": "rg-spaces-stg",
-          "cost": 434.56
+          "cost": 450.21
         },
         {
           "name": "rg-venuebooking-stg",
-          "cost": 419.58
+          "cost": 434.97
         },
         {
           "name": "rg-bpla",
-          "cost": 408.92
+          "cost": 423.92
         },
         {
           "name": "RG-AIPROSPECTING",
-          "cost": 386.17
+          "cost": 400.54
         },
         {
           "name": "rg-MagOneAI",
-          "cost": 355.3
+          "cost": 368.27
         }
       ],
       "costByRegion": [
         {
           "name": "uaenorth",
-          "cost": 34795.57
+          "cost": 35617.46
         },
         {
           "name": "uaecentral",
@@ -2741,15 +2753,15 @@
         },
         {
           "name": "All Regions",
-          "cost": 402.16
+          "cost": 416.91
         },
         {
           "name": "CentralUS",
-          "cost": 250.86
+          "cost": 259.55
         },
         {
           "name": "eastasia",
-          "cost": 26.32
+          "cost": 26.97
         },
         {
           "name": "Unassigned",
@@ -2757,23 +2769,23 @@
         },
         {
           "name": "EastUS2",
-          "cost": 13.47
+          "cost": 14.19
         },
         {
           "name": "westeurope",
-          "cost": 11.6
+          "cost": 12.62
         },
         {
           "name": "northeurope",
-          "cost": 11.11
+          "cost": 11.47
         },
         {
           "name": "EastUS",
-          "cost": 10.27
+          "cost": 10.63
         },
         {
           "name": "westus3",
-          "cost": 3.54
+          "cost": 4.26
         },
         {
           "name": "Europe",
@@ -2781,7 +2793,7 @@
         },
         {
           "name": "WestUS",
-          "cost": 0.11
+          "cost": 0.12
         },
         {
           "name": "westus2",
@@ -2863,11 +2875,11 @@
         },
         {
           "date": "2026-11-19",
-          "cost": 1591.32
+          "cost": 1592.33
         },
         {
           "date": "2026-11-20",
-          "cost": 1612.29
+          "cost": 1613.34
         },
         {
           "date": "2026-11-21",
@@ -2879,11 +2891,11 @@
         },
         {
           "date": "2026-11-23",
-          "cost": 1353.56
+          "cost": 1354.25
         },
         {
           "date": "2026-11-24",
-          "cost": 1967.19
+          "cost": 1968.18
         },
         {
           "date": "2026-11-25",
@@ -2895,11 +2907,15 @@
         },
         {
           "date": "2026-11-27",
-          "cost": 2086.45
+          "cost": 2086.46
         },
         {
           "date": "2026-11-28",
-          "cost": 545.03
+          "cost": 1164.68
+        },
+        {
+          "date": "2026-11-29",
+          "cost": 225.76
         }
       ],
       "topResources": [
@@ -2916,7 +2932,7 @@
           "region": "uaecentral"
         },
         {
-          "cost": 3493.47,
+          "cost": 3563.28,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -2940,7 +2956,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 1993.4,
+          "cost": 1997.33,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -2964,7 +2980,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 1041.0,
+          "cost": 1048.5,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -2976,7 +2992,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 867.36,
+          "cost": 898.48,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -2984,11 +3000,11 @@
           "resourceId": "/subscriptions/4204181e-c92a-4d8d-962d-639104a033dc/resourcegroups/rg-net01/providers/microsoft.network/azurefirewalls/hub-fw01",
           "subscriptionName": "Az Network",
           "resourceGroup": "rg-net01",
-          "service": "Bandwidth",
+          "service": "Virtual Network",
           "region": "uaenorth"
         },
         {
-          "cost": 837.26,
+          "cost": 839.95,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3000,7 +3016,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 836.2,
+          "cost": 839.47,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3012,7 +3028,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 820.53,
+          "cost": 821.83,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3036,7 +3052,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 621.69,
+          "cost": 644.52,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3048,7 +3064,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 519.92,
+          "cost": 521.79,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3060,7 +3076,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 474.33,
+          "cost": 490.85,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3068,11 +3084,11 @@
           "resourceId": "/subscriptions/4204181e-c92a-4d8d-962d-639104a033dc/resourcegroups/rg-net01/providers/microsoft.network/applicationgateways/hub-agw01",
           "subscriptionName": "Az Network",
           "resourceGroup": "rg-net01",
-          "service": "Bandwidth",
+          "service": "Application Gateway",
           "region": "uaenorth"
         },
         {
-          "cost": 459.81,
+          "cost": 475.96,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3084,7 +3100,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 362.44,
+          "cost": 375.73,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3096,7 +3112,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 362.41,
+          "cost": 375.7,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3108,7 +3124,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 342.84,
+          "cost": 355.42,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3120,7 +3136,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 307.37,
+          "cost": 318.65,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3132,7 +3148,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 305.62,
+          "cost": 316.84,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3144,7 +3160,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 305.31,
+          "cost": 316.52,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3156,7 +3172,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 305.05,
+          "cost": 316.25,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3168,7 +3184,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 302.71,
+          "cost": 314.47,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3180,7 +3196,7 @@
           "region": "uaenorth"
         },
         {
-          "cost": 292.84,
+          "cost": 303.53,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -3192,15 +3208,15 @@
           "region": "All Regions"
         },
         {
-          "cost": 289.77,
+          "cost": 298.68,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
-          "resourceName": "intelligent-onboarding-openai",
-          "resourceId": "/subscriptions/fa06ae09-354e-4f82-9ba9-a2ee31257ae7/resourceGroups/rg-intelligenceonboarding/providers/Microsoft.CognitiveServices/accounts/intelligent-onboarding-openai",
+          "resourceName": "pg-magoneai",
+          "resourceId": "/subscriptions/FA06AE09-354E-4F82-9BA9-A2EE31257AE7/resourceGroups/rg-MagOneAI/providers/Microsoft.DBforPostgreSQL/flexibleservers/pg-magoneai",
           "subscriptionName": "Digital",
-          "resourceGroup": "rg-intelligenceonboarding",
-          "service": "Foundry Models",
+          "resourceGroup": "rg-MagOneAI",
+          "service": "Azure Database for PostgreSQL",
           "region": "uaenorth"
         }
       ]
@@ -3230,10 +3246,10 @@
   },
   "overall": {
     "summary": {
-      "totalCost": 324533.77,
+      "totalCost": 326313.1,
       "subscriptionCount": 57,
-      "resourceGroupCount": 1128,
-      "resourceCount": 215670
+      "resourceGroupCount": 1130,
+      "resourceCount": 222583
     },
     "monthList": [
       "2026-11"
@@ -3241,227 +3257,227 @@
     "costByClient": [
       {
         "name": "Etihad Airways",
-        "cost": 281943.9
+        "cost": 282874.06
       },
       {
         "name": "DIFC",
-        "cost": 42589.87
+        "cost": 43439.04
       }
     ],
     "costByMonth": [
       {
         "name": "2026-11",
-        "cost": 324533.77
+        "cost": 326313.1
       }
     ],
     "costBySubscription": [
       {
         "name": "EDP2 PROD",
-        "cost": 133393.6
+        "cost": 134364.29
       },
       {
         "name": "Spoke_EY_Digital",
-        "cost": 35964.28
+        "cost": 35723.03
       },
       {
         "name": "Connected Ops",
-        "cost": 33981.63
+        "cost": 34198.65
       },
       {
         "name": "Amadeus Data Platform",
-        "cost": 24824.24
+        "cost": 25264.22
       },
       {
         "name": "Digital",
-        "cost": 18167.63
+        "cost": 18569.69
       },
       {
         "name": "EDP2 PPE",
-        "cost": 8182.48
+        "cost": 8336.36
       },
       {
         "name": "AI Hub - PPE",
-        "cost": 7568.28
+        "cost": 7372.12
       },
       {
         "name": "Copilot Cowork",
         "cost": 7044.76
       },
       {
-        "name": "Dev_Test_EY_Digital",
-        "cost": 6020.99
-      },
-      {
         "name": "InfoSEC-SOC",
-        "cost": 5997.98
+        "cost": 6160.55
       },
       {
-        "name": "PPE_Spoke_EY_Digital",
-        "cost": 4716.2
+        "name": "Dev_Test_EY_Digital",
+        "cost": 5851.54
       },
       {
         "name": "Conversation Platform - PROD",
-        "cost": 4324.84
+        "cost": 5613.5
+      },
+      {
+        "name": "PPE_Spoke_EY_Digital",
+        "cost": 4560.09
       },
       {
         "name": "Enterprise Application BI",
-        "cost": 4085.04
+        "cost": 4105.01
       },
       {
         "name": "Digital Dev/Test",
-        "cost": 3857.83
+        "cost": 3997.0
       },
       {
         "name": "Az Network",
-        "cost": 3363.61
-      },
-      {
-        "name": "AVD Production",
-        "cost": 2609.11
+        "cost": 3486.91
       },
       {
         "name": "AI HUB",
-        "cost": 2417.06
+        "cost": 2509.68
       },
       {
-        "name": "Source Code Management",
-        "cost": 2069.19
-      },
-      {
-        "name": "Managed File Transfer Prod",
-        "cost": 1933.21
-      },
-      {
-        "name": "Connected OPS PPE",
-        "cost": 1682.37
+        "name": "EVS PreProd",
+        "cost": 2196.07
       },
       {
         "name": "Hub_EY_Digital",
-        "cost": 1147.12
+        "cost": 1799.72
       },
       {
-        "name": "SecOps Azure LogsToQRadar",
-        "cost": 1128.65
+        "name": "Source Code Management",
+        "cost": 1678.95
+      },
+      {
+        "name": "AVD Production",
+        "cost": 1626.36
+      },
+      {
+        "name": "Managed File Transfer Prod",
+        "cost": 1426.6
+      },
+      {
+        "name": "Connected OPS PPE",
+        "cost": 1017.07
       },
       {
         "name": "FPR production",
-        "cost": 1057.25
+        "cost": 1014.02
       },
       {
-        "name": "Landing Zone",
-        "cost": 994.86
+        "name": "SecOps Azure LogsToQRadar",
+        "cost": 909.58
       },
       {
         "name": "Crew PDA (F2O)",
-        "cost": 970.51
+        "cost": 881.83
       }
     ],
     "costByService": [
       {
         "name": "Storage",
-        "cost": 82690.34
+        "cost": 86096.5
       },
       {
         "name": "SaaS",
-        "cost": 64516.78
+        "cost": 67515.37
       },
       {
         "name": "Virtual Machines",
-        "cost": 52906.52
+        "cost": 51146.23
       },
       {
         "name": "Azure Synapse Analytics",
-        "cost": 25349.78
+        "cost": 25350.89
       },
       {
         "name": "Microsoft Fabric",
-        "cost": 22135.94
+        "cost": 22135.78
       },
       {
         "name": "Azure Cosmos DB",
-        "cost": 11164.13
-      },
-      {
-        "name": "Microsoft Copilot Studio",
-        "cost": 9555.95
+        "cost": 10859.58
       },
       {
         "name": "Foundry Models",
-        "cost": 9391.51
+        "cost": 9702.71
+      },
+      {
+        "name": "Microsoft Copilot Studio",
+        "cost": 8561.73
       },
       {
         "name": "Azure App Service",
-        "cost": 5265.7
+        "cost": 5578.65
       },
       {
         "name": "Virtual Network",
-        "cost": 4175.95
+        "cost": 3760.72
       },
       {
         "name": "Azure Database for PostgreSQL",
-        "cost": 3622.78
+        "cost": 3657.58
       },
       {
         "name": "Log Analytics",
-        "cost": 3427.31
+        "cost": 3587.12
       },
       {
         "name": "API Management",
-        "cost": 3288.77
-      },
-      {
-        "name": "Foundry Tools",
-        "cost": 2348.68
+        "cost": 3249.01
       },
       {
         "name": "SQL Database",
-        "cost": 2275.76
+        "cost": 2338.0
       },
       {
-        "name": "GitHub",
-        "cost": 2132.46
+        "name": "Foundry Tools",
+        "cost": 2330.25
       },
       {
         "name": "Redis Cache",
-        "cost": 1885.51
+        "cost": 1842.2
       },
       {
-        "name": "Azure Data Factory v2",
-        "cost": 1825.73
+        "name": "GitHub",
+        "cost": 1742.22
       },
       {
         "name": "Application Gateway",
-        "cost": 1787.15
+        "cost": 1573.96
       },
       {
         "name": "Load Balancer",
-        "cost": 1643.11
+        "cost": 1460.17
       },
       {
-        "name": "Event Hubs",
-        "cost": 1409.65
+        "name": "Azure Data Factory v2",
+        "cost": 1391.9
       },
       {
         "name": "Microsoft Graph data connect",
-        "cost": 1041.0
+        "cost": 1048.5
       },
       {
         "name": "Azure Bastion",
-        "cost": 943.88
-      },
-      {
-        "name": "Azure Front Door Service",
-        "cost": 905.19
+        "cost": 896.4
       },
       {
         "name": "Azure Firewall",
-        "cost": 846.09
+        "cost": 876.66
+      },
+      {
+        "name": "Event Hubs",
+        "cost": 843.26
+      },
+      {
+        "name": "Azure Front Door Service",
+        "cost": 832.06
       }
     ],
     "costByResourceGroup": [
       {
         "name": "Unassigned",
-        "cost": 150041.32
+        "cost": 149816.06
       },
       {
         "name": "ComplexEventProcessingMonthlyBilling",
@@ -3472,32 +3488,28 @@
         "cost": 25000.0
       },
       {
-        "name": "copilot-credits-rg",
-        "cost": 9555.23
-      },
-      {
         "name": "rg-edp-prod-data-storage-platform",
-        "cost": 7794.45
+        "cost": 11221.17
       },
       {
-        "name": "IS_Foundry",
-        "cost": 3503.4
+        "name": "copilot-credits-rg",
+        "cost": 8561.01
       },
       {
         "name": "rg-aicp-uaenorth",
-        "cost": 3134.12
+        "cost": 4645.97
       },
       {
-        "name": "DATABRICKS-RG-AZDB-EDM-UC-PROD-UAENORTH-QY3FIRUAEXHBI",
-        "cost": 2724.85
-      },
-      {
-        "name": "rg-aics",
-        "cost": 2595.82
+        "name": "IS_Foundry",
+        "cost": 3573.21
       },
       {
         "name": "rg-compliancesentinel",
-        "cost": 2558.18
+        "cost": 2569.63
+      },
+      {
+        "name": "DATABRICKS-RG-AZDB-EDM-UC-PROD-UAENORTH-QY3FIRUAEXHBI",
+        "cost": 2521.61
       },
       {
         "name": "rg-lens",
@@ -3505,65 +3517,69 @@
       },
       {
         "name": "rg-edp-cops-prod-realtime-ingest-process-platform",
-        "cost": 2273.73
+        "cost": 2399.4
+      },
+      {
+        "name": "rg-aics",
+        "cost": 2339.8
       },
       {
         "name": "rg-aicp",
-        "cost": 2233.25
-      },
-      {
-        "name": "PRODUCTION",
-        "cost": 2002.27
-      },
-      {
-        "name": "rg-edp-prod-data-serving-platform",
-        "cost": 1961.94
-      },
-      {
-        "name": "rg-net01",
-        "cost": 1731.33
-      },
-      {
-        "name": "rg-govservices",
-        "cost": 1651.63
+        "cost": 2265.44
       },
       {
         "name": "central-infosec-ms-weu",
-        "cost": 1553.68
+        "cost": 2119.93
       },
       {
-        "name": "RG-MFT-PROD-INGEST",
-        "cost": 1526.85
+        "name": "PRODUCTION",
+        "cost": 2006.25
+      },
+      {
+        "name": "rg-zella-stage",
+        "cost": 1992.48
+      },
+      {
+        "name": "rg-net01",
+        "cost": 1794.71
+      },
+      {
+        "name": "rg-govservices",
+        "cost": 1667.6
+      },
+      {
+        "name": "rg-edp-prod-data-serving-platform",
+        "cost": 1466.89
       },
       {
         "name": "rg-aiprospecting",
-        "cost": 1352.11
+        "cost": 1402.0
       },
       {
         "name": "rg-spaces",
-        "cost": 1321.63
+        "cost": 1369.23
       },
       {
         "name": "rg-intelligenceonboarding",
-        "cost": 1276.35
+        "cost": 1284.34
       },
       {
         "name": "rg-venuebooking",
-        "cost": 1231.77
+        "cost": 1277.84
       },
       {
-        "name": "DATABRICKS-RG-AZDB-EDP-PROD-UAENORTH-BODBWEMHHFHVM",
-        "cost": 1093.72
+        "name": "RG-EDP-DATA-SERVING-TABLEAU-PLATFORM",
+        "cost": 1214.48
       },
       {
-        "name": "DATABRICKS-RG-AZDB-EDPPROD-COPS-UAENORTH-YR5GMPTO4HLYM",
-        "cost": 1066.34
+        "name": "rg-uaen-prod-1a_ingest_analytics-cmg",
+        "cost": 1209.16
       }
     ],
     "costByRegion": [
       {
         "name": "uaenorth",
-        "cost": 198325.25
+        "cost": 198457.37
       },
       {
         "name": "Unassigned",
@@ -3571,67 +3587,67 @@
       },
       {
         "name": "westeurope",
-        "cost": 19422.45
+        "cost": 19444.15
       },
       {
         "name": "northeurope",
-        "cost": 14099.45
-      },
-      {
-        "name": "uaecentral",
-        "cost": 10540.96
+        "cost": 14337.48
       },
       {
         "name": "All Regions",
-        "cost": 8408.86
+        "cost": 11321.36
       },
       {
-        "name": "EastUS",
-        "cost": 2185.32
+        "name": "uaecentral",
+        "cost": 9445.0
       },
       {
         "name": "swedencentral",
-        "cost": 1834.84
+        "cost": 1820.1
+      },
+      {
+        "name": "EastUS",
+        "cost": 1796.55
       },
       {
         "name": "EastUS2",
-        "cost": 299.74
+        "cost": 309.14
       },
       {
         "name": "CentralUS",
-        "cost": 265.16
+        "cost": 275.34
       },
       {
         "name": "WestUS",
-        "cost": 158.67
+        "cost": 104.18
       },
       {
         "name": "southindia",
-        "cost": 50.52
+        "cost": 60.27
       },
       {
         "name": "southeastasia",
-        "cost": 43.72
-      },
-      {
-        "name": "westus2",
-        "cost": 35.03
-      },
-      {
-        "name": "eastasia",
-        "cost": 30.32
+        "cost": 44.25
       },
       {
         "name": "uksouth",
-        "cost": 24.95
+        "cost": 31.55
+      },
+      {
+        "name": "eastasia",
+        "cost": 30.7
+      },
+      {
+        "name": "westus2",
+        "cost": 20.3
       },
       {
         "name": "NorthCentralUs",
-        "cost": 8.96
+        "cost": 15.08
       },
       {
         "name": "westus3",
-        "cost": 3.54
+        "cost": 4.26
       },
       {
         "name": "Europe",
@@ -3639,7 +3655,7 @@
       },
       {
         "name": "centralindia",
-        "cost": 0.06
+        "cost": 0.04
       },
       {
         "name": "canadaeast",
@@ -3661,115 +3677,119 @@
     "dailyTrend": [
       {
         "date": "2026-11-01",
-        "cost": 21398.54
+        "cost": 15348.55
       },
       {
         "date": "2026-11-02",
-        "cost": 7171.95
+        "cost": 1889.45
       },
       {
         "date": "2026-11-03",
-        "cost": 7503.19
+        "cost": 10440.94
       },
       {
         "date": "2026-11-04",
-        "cost": 7953.99
+        "cost": 12792.48
       },
       {
         "date": "2026-11-05",
-        "cost": 1827.53
+        "cost": 5892.3
       },
       {
         "date": "2026-11-06",
-        "cost": 26883.67
+        "cost": 29366.18
       },
       {
         "date": "2026-11-07",
-        "cost": 2738.23
+        "cost": 3514.4
       },
       {
         "date": "2026-11-08",
-        "cost": 5241.19
+        "cost": 1283.63
       },
       {
         "date": "2026-11-09",
-        "cost": 1878.71
+        "cost": 4572.12
       },
       {
         "date": "2026-11-10",
-        "cost": 6292.42
+        "cost": 3902.98
       },
       {
         "date": "2026-11-11",
-        "cost": 4667.3
+        "cost": 7123.76
       },
       {
         "date": "2026-11-12",
-        "cost": 8059.43
+        "cost": 5913.69
       },
       {
         "date": "2026-11-13",
-        "cost": 14443.53
+        "cost": 9029.64
       },
       {
         "date": "2026-11-14",
-        "cost": 7138.73
+        "cost": 5493.96
       },
       {
         "date": "2026-11-15",
-        "cost": 33001.59
+        "cost": 34513.97
       },
       {
         "date": "2026-11-16",
-        "cost": 5530.17
+        "cost": 2692.2
       },
       {
         "date": "2026-11-17",
-        "cost": 9763.97
+        "cost": 3239.88
       },
       {
         "date": "2026-11-18",
-        "cost": 8929.03
+        "cost": 3565.11
       },
       {
         "date": "2026-11-19",
-        "cost": 11078.04
+        "cost": 15603.43
       },
       {
         "date": "2026-11-20",
-        "cost": 1612.29
+        "cost": 5815.21
       },
       {
         "date": "2026-11-21",
-        "cost": 95909.72
+        "cost": 96619.47
       },
       {
         "date": "2026-11-22",
-        "cost": 7808.14
+        "cost": 14056.18
       },
       {
         "date": "2026-11-23",
-        "cost": 1353.56
+        "cost": 2551.62
       },
       {
         "date": "2026-11-24",
-        "cost": 1967.19
+        "cost": 5843.58
       },
       {
         "date": "2026-11-25",
-        "cost": 1918.71
+        "cost": 11727.56
       },
       {
         "date": "2026-11-26",
-        "cost": 8525.71
+        "cost": 2740.98
       },
       {
         "date": "2026-11-27",
-        "cost": 2086.45
+        "cost": 5828.3
       },
       {
         "date": "2026-11-28",
-        "cost": 11850.79
+        "cost": 2226.98
+      },
+      {
+        "date": "2026-11-29",
+        "cost": 2724.53
       }
     ],
     "topResources": [
@@ -3834,6 +3854,18 @@
         "region": "uaenorth"
       },
       {
+        "cost": 11212.42,
+        "clientKey": "etihad",
+        "clientName": "Etihad Airways",
+        "month": "2026-11",
+        "resourceName": "stedpprod",
+        "resourceId": "/subscriptions/8222ce10-b482-4ac7-9874-73177da43423/resourceGroups/rg-edp-prod-data-storage-platform/providers/Microsoft.Storage/storageAccounts/stedpprod",
+        "subscriptionName": "EDP2 PROD",
+        "resourceGroup": "rg-edp-prod-data-storage-platform",
+        "service": "Storage",
+        "region": "uaenorth"
+      },
+      {
         "cost": 8949.5,
         "clientKey": "etihad",
         "clientName": "Etihad Airways",
@@ -3844,18 +3876,6 @@
         "resourceGroup": "Unassigned",
         "service": "Azure Synapse Analytics",
         "region": "northeurope"
-      },
-      {
-        "cost": 7785.01,
-        "clientKey": "etihad",
-        "clientName": "Etihad Airways",
-        "month": "2026-11",
-        "resourceName": "stedpprod",
-        "resourceId": "/subscriptions/8222ce10-b482-4ac7-9874-73177da43423/resourceGroups/rg-edp-prod-data-storage-platform/providers/Microsoft.Storage/storageAccounts/stedpprod",
-        "subscriptionName": "EDP2 PROD",
-        "resourceGroup": "rg-edp-prod-data-storage-platform",
-        "service": "Storage",
-        "region": "uaenorth"
       },
       {
         "cost": 7036.48,
@@ -3875,7 +3895,7 @@
         "clientName": "Etihad Airways",
         "month": "2026-11",
         "resourceName": "",
-        "resourceId": "/providers/Microsoft.Capacity/reservationOrders/676f6972-5034-4136-abfe-4fcdf4bfc693/reservations/",
+        "resourceId": "/providers/Microsoft.Capacity/reservationOrders/87017537-77e5-4c01-8d4f-9c48c3944391/reservations/",
         "subscriptionName": "EDP2 PROD",
         "resourceGroup": "Unassigned",
         "service": "Microsoft Fabric",
@@ -3887,7 +3907,7 @@
         "clientName": "Etihad Airways",
         "month": "2026-11",
         "resourceName": "",
-        "resourceId": "/providers/Microsoft.Capacity/reservationOrders/87017537-77e5-4c01-8d4f-9c48c3944391/reservations/",
+        "resourceId": "/providers/Microsoft.Capacity/reservationOrders/676f6972-5034-4136-abfe-4fcdf4bfc693/reservations/",
         "subscriptionName": "EDP2 PROD",
         "resourceGroup": "Unassigned",
         "service": "Microsoft Fabric",
@@ -3906,7 +3926,19 @@
         "region": "uaenorth"
       },
       {
-        "cost": 3493.47,
+        "cost": 3578.22,
+        "clientKey": "etihad",
+        "clientName": "Etihad Airways",
+        "month": "2026-11",
+        "resourceName": "foundry-prod-ai-cp-uaen-02",
+        "resourceId": "/subscriptions/cb6adc14-ada8-4530-ae32-cca4503b33c5/resourceGroups/rg-aicp-uaenorth/providers/Microsoft.CognitiveServices/accounts/foundry-prod-ai-cp-uaen-02",
+        "subscriptionName": "Conversation Platform - PROD",
+        "resourceGroup": "rg-aicp-uaenorth",
+        "service": "SaaS",
+        "region": "All Regions"
+      },
+      {
+        "cost": 3563.28,
         "clientKey": "difc",
         "clientName": "DIFC",
         "month": "2026-11",
@@ -3959,7 +3991,7 @@
         "clientName": "Etihad Airways",
         "month": "2026-11",
         "resourceName": "",
-        "resourceId": "/providers/Microsoft.Capacity/reservationOrders/d2707216-19a1-45ec-9d07-46a136d9fb93/reservations/",
+        "resourceId": "/providers/Microsoft.Capacity/reservationOrders/1cd90b6c-2dde-4580-8236-2569c820bca1/reservations/",
         "subscriptionName": "EDP2 PROD",
         "resourceGroup": "Unassigned",
         "service": "Microsoft Fabric",
@@ -3971,7 +4003,7 @@
         "clientName": "Etihad Airways",
         "month": "2026-11",
         "resourceName": "",
-        "resourceId": "/providers/Microsoft.Capacity/reservationOrders/1cd90b6c-2dde-4580-8236-2569c820bca1/reservations/",
+        "resourceId": "/providers/Microsoft.Capacity/reservationOrders/d2707216-19a1-45ec-9d07-46a136d9fb93/reservations/",
         "subscriptionName": "EDP2 PROD",
         "resourceGroup": "Unassigned",
         "service": "Microsoft Fabric",
@@ -4038,18 +4070,6 @@
         "region": "westeurope"
       },
       {
-        "cost": 2562.95,
-        "clientKey": "etihad",
-        "clientName": "Etihad Airways",
-        "month": "2026-11",
-        "resourceName": "ai-foundry-conv-svc",
-        "resourceId": "/subscriptions/73a0aa03-a5e1-43cc-ac24-36de83ece224/resourceGroups/rg-aics/providers/Microsoft.CognitiveServices/accounts/ai-foundry-conv-svc",
-        "subscriptionName": "AI Hub - PPE",
-        "resourceGroup": "rg-aics",
-        "service": "SaaS",
-        "region": "All Regions"
-      },
-      {
         "cost": 2400.22,
         "clientKey": "difc",
         "clientName": "DIFC",
@@ -4062,25 +4082,25 @@
         "region": "uaenorth"
       },
       {
-        "cost": 2222.3,
+        "cost": 2328.6,
         "clientKey": "etihad",
         "clientName": "Etihad Airways",
         "month": "2026-11",
-        "resourceName": "coworkPOCUsers",
-        "resourceId": "/subscriptions/3c23ba49-ee04-4a66-80e2-3ebffcd96c26/resourceGroups/copilot-credits-rg/providers/Microsoft.PowerPlatform/accounts/coworkPOCUsers",
-        "subscriptionName": "AVD Production",
-        "resourceGroup": "copilot-credits-rg",
-        "service": "Microsoft Copilot Studio",
-        "region": "uaecentral"
+        "resourceName": "ai-foundry-conv-svc",
+        "resourceId": "/subscriptions/73a0aa03-a5e1-43cc-ac24-36de83ece224/resourceGroups/rg-aics/providers/Microsoft.CognitiveServices/accounts/ai-foundry-conv-svc",
+        "subscriptionName": "AI Hub - PPE",
+        "resourceGroup": "rg-aics",
+        "service": "SaaS",
+        "region": "All Regions"
       }
     ],
     "months": {
       "2026-11": {
         "summary": {
-          "totalCost": 324533.77,
+          "totalCost": 326313.1,
           "subscriptionCount": 57,
-          "resourceGroupCount": 1128,
-          "resourceCount": 215670
+          "resourceGroupCount": 1130,
+          "resourceCount": 222583
         },
         "monthList": [
           "2026-11"
@@ -4088,227 +4108,227 @@
         "costByClient": [
           {
             "name": "Etihad Airways",
-            "cost": 281943.9
+            "cost": 282874.06
           },
           {
             "name": "DIFC",
-            "cost": 42589.87
+            "cost": 43439.04
           }
         ],
         "costByMonth": [
           {
             "name": "2026-11",
-            "cost": 324533.77
+            "cost": 326313.1
           }
         ],
         "costBySubscription": [
           {
             "name": "EDP2 PROD",
-            "cost": 133393.6
+            "cost": 134364.29
           },
           {
             "name": "Spoke_EY_Digital",
-            "cost": 35964.28
+            "cost": 35723.03
           },
           {
             "name": "Connected Ops",
-            "cost": 33981.63
+            "cost": 34198.65
           },
           {
             "name": "Amadeus Data Platform",
-            "cost": 24824.24
+            "cost": 25264.22
           },
           {
             "name": "Digital",
-            "cost": 18167.63
+            "cost": 18569.69
           },
           {
             "name": "EDP2 PPE",
-            "cost": 8182.48
+            "cost": 8336.36
           },
           {
             "name": "AI Hub - PPE",
-            "cost": 7568.28
+            "cost": 7372.12
           },
           {
             "name": "Copilot Cowork",
             "cost": 7044.76
           },
           {
-            "name": "Dev_Test_EY_Digital",
-            "cost": 6020.99
-          },
-          {
             "name": "InfoSEC-SOC",
-            "cost": 5997.98
+            "cost": 6160.55
           },
           {
-            "name": "PPE_Spoke_EY_Digital",
-            "cost": 4716.2
+            "name": "Dev_Test_EY_Digital",
+            "cost": 5851.54
           },
           {
             "name": "Conversation Platform - PROD",
-            "cost": 4324.84
+            "cost": 5613.5
+          },
+          {
+            "name": "PPE_Spoke_EY_Digital",
+            "cost": 4560.09
           },
           {
             "name": "Enterprise Application BI",
-            "cost": 4085.04
+            "cost": 4105.01
           },
           {
             "name": "Digital Dev/Test",
-            "cost": 3857.83
+            "cost": 3997.0
           },
           {
             "name": "Az Network",
-            "cost": 3363.61
-          },
-          {
-            "name": "AVD Production",
-            "cost": 2609.11
+            "cost": 3486.91
           },
           {
             "name": "AI HUB",
-            "cost": 2417.06
+            "cost": 2509.68
           },
           {
-            "name": "Source Code Management",
-            "cost": 2069.19
-          },
-          {
-            "name": "Managed File Transfer Prod",
-            "cost": 1933.21
-          },
-          {
-            "name": "Connected OPS PPE",
-            "cost": 1682.37
+            "name": "EVS PreProd",
+            "cost": 2196.07
           },
           {
             "name": "Hub_EY_Digital",
-            "cost": 1147.12
+            "cost": 1799.72
           },
           {
-            "name": "SecOps Azure LogsToQRadar",
-            "cost": 1128.65
+            "name": "Source Code Management",
+            "cost": 1678.95
+          },
+          {
+            "name": "AVD Production",
+            "cost": 1626.36
+          },
+          {
+            "name": "Managed File Transfer Prod",
+            "cost": 1426.6
+          },
+          {
+            "name": "Connected OPS PPE",
+            "cost": 1017.07
           },
           {
             "name": "FPR production",
-            "cost": 1057.25
+            "cost": 1014.02
           },
           {
-            "name": "Landing Zone",
-            "cost": 994.86
+            "name": "SecOps Azure LogsToQRadar",
+            "cost": 909.58
           },
           {
             "name": "Crew PDA (F2O)",
-            "cost": 970.51
+            "cost": 881.83
           }
         ],
         "costByService": [
           {
             "name": "Storage",
-            "cost": 82690.34
+            "cost": 86096.5
           },
           {
             "name": "SaaS",
-            "cost": 64516.78
+            "cost": 67515.37
           },
           {
             "name": "Virtual Machines",
-            "cost": 52906.52
+            "cost": 51146.23
           },
           {
             "name": "Azure Synapse Analytics",
-            "cost": 25349.78
+            "cost": 25350.89
           },
           {
             "name": "Microsoft Fabric",
-            "cost": 22135.94
+            "cost": 22135.78
           },
           {
             "name": "Azure Cosmos DB",
-            "cost": 11164.13
-          },
-          {
-            "name": "Microsoft Copilot Studio",
-            "cost": 9555.95
+            "cost": 10859.58
           },
           {
             "name": "Foundry Models",
-            "cost": 9391.51
+            "cost": 9702.71
+          },
+          {
+            "name": "Microsoft Copilot Studio",
+            "cost": 8561.73
           },
           {
             "name": "Azure App Service",
-            "cost": 5265.7
+            "cost": 5578.65
           },
           {
             "name": "Virtual Network",
-            "cost": 4175.95
+            "cost": 3760.72
           },
           {
             "name": "Azure Database for PostgreSQL",
-            "cost": 3622.78
+            "cost": 3657.58
           },
           {
             "name": "Log Analytics",
-            "cost": 3427.31
+            "cost": 3587.12
           },
           {
             "name": "API Management",
-            "cost": 3288.77
-          },
-          {
-            "name": "Foundry Tools",
-            "cost": 2348.68
+            "cost": 3249.01
           },
           {
             "name": "SQL Database",
-            "cost": 2275.76
+            "cost": 2338.0
           },
           {
-            "name": "GitHub",
-            "cost": 2132.46
+            "name": "Foundry Tools",
+            "cost": 2330.25
           },
           {
             "name": "Redis Cache",
-            "cost": 1885.51
+            "cost": 1842.2
           },
           {
-            "name": "Azure Data Factory v2",
-            "cost": 1825.73
+            "name": "GitHub",
+            "cost": 1742.22
           },
           {
             "name": "Application Gateway",
-            "cost": 1787.15
+            "cost": 1573.96
           },
           {
             "name": "Load Balancer",
-            "cost": 1643.11
+            "cost": 1460.17
           },
           {
-            "name": "Event Hubs",
-            "cost": 1409.65
+            "name": "Azure Data Factory v2",
+            "cost": 1391.9
           },
           {
             "name": "Microsoft Graph data connect",
-            "cost": 1041.0
+            "cost": 1048.5
           },
           {
             "name": "Azure Bastion",
-            "cost": 943.88
-          },
-          {
-            "name": "Azure Front Door Service",
-            "cost": 905.19
+            "cost": 896.4
           },
           {
             "name": "Azure Firewall",
-            "cost": 846.09
+            "cost": 876.66
+          },
+          {
+            "name": "Event Hubs",
+            "cost": 843.26
+          },
+          {
+            "name": "Azure Front Door Service",
+            "cost": 832.06
           }
         ],
         "costByResourceGroup": [
           {
             "name": "Unassigned",
-            "cost": 150041.32
+            "cost": 149816.06
           },
           {
             "name": "ComplexEventProcessingMonthlyBilling",
@@ -4319,32 +4339,28 @@
             "cost": 25000.0
           },
           {
-            "name": "copilot-credits-rg",
-            "cost": 9555.23
-          },
-          {
             "name": "rg-edp-prod-data-storage-platform",
-            "cost": 7794.45
+            "cost": 11221.17
           },
           {
-            "name": "IS_Foundry",
-            "cost": 3503.4
+            "name": "copilot-credits-rg",
+            "cost": 8561.01
           },
           {
             "name": "rg-aicp-uaenorth",
-            "cost": 3134.12
+            "cost": 4645.97
           },
           {
-            "name": "DATABRICKS-RG-AZDB-EDM-UC-PROD-UAENORTH-QY3FIRUAEXHBI",
-            "cost": 2724.85
-          },
-          {
-            "name": "rg-aics",
-            "cost": 2595.82
+            "name": "IS_Foundry",
+            "cost": 3573.21
           },
           {
             "name": "rg-compliancesentinel",
-            "cost": 2558.18
+            "cost": 2569.63
+          },
+          {
+            "name": "DATABRICKS-RG-AZDB-EDM-UC-PROD-UAENORTH-QY3FIRUAEXHBI",
+            "cost": 2521.61
           },
           {
             "name": "rg-lens",
@@ -4352,65 +4368,69 @@
           },
           {
             "name": "rg-edp-cops-prod-realtime-ingest-process-platform",
-            "cost": 2273.73
+            "cost": 2399.4
+          },
+          {
+            "name": "rg-aics",
+            "cost": 2339.8
           },
           {
             "name": "rg-aicp",
-            "cost": 2233.25
-          },
-          {
-            "name": "PRODUCTION",
-            "cost": 2002.27
-          },
-          {
-            "name": "rg-edp-prod-data-serving-platform",
-            "cost": 1961.94
-          },
-          {
-            "name": "rg-net01",
-            "cost": 1731.33
-          },
-          {
-            "name": "rg-govservices",
-            "cost": 1651.63
+            "cost": 2265.44
           },
           {
             "name": "central-infosec-ms-weu",
-            "cost": 1553.68
+            "cost": 2119.93
           },
           {
-            "name": "RG-MFT-PROD-INGEST",
-            "cost": 1526.85
+            "name": "PRODUCTION",
+            "cost": 2006.25
+          },
+          {
+            "name": "rg-zella-stage",
+            "cost": 1992.48
+          },
+          {
+            "name": "rg-net01",
+            "cost": 1794.71
+          },
+          {
+            "name": "rg-govservices",
+            "cost": 1667.6
+          },
+          {
+            "name": "rg-edp-prod-data-serving-platform",
+            "cost": 1466.89
           },
           {
             "name": "rg-aiprospecting",
-            "cost": 1352.11
+            "cost": 1402.0
           },
           {
             "name": "rg-spaces",
-            "cost": 1321.63
+            "cost": 1369.23
           },
           {
             "name": "rg-intelligenceonboarding",
-            "cost": 1276.35
+            "cost": 1284.34
           },
           {
             "name": "rg-venuebooking",
-            "cost": 1231.77
+            "cost": 1277.84
           },
           {
-            "name": "DATABRICKS-RG-AZDB-EDP-PROD-UAENORTH-BODBWEMHHFHVM",
-            "cost": 1093.72
+            "name": "RG-EDP-DATA-SERVING-TABLEAU-PLATFORM",
+            "cost": 1214.48
           },
           {
-            "name": "DATABRICKS-RG-AZDB-EDPPROD-COPS-UAENORTH-YR5GMPTO4HLYM",
-            "cost": 1066.34
+            "name": "rg-uaen-prod-1a_ingest_analytics-cmg",
+            "cost": 1209.16
           }
         ],
         "costByRegion": [
           {
             "name": "uaenorth",
-            "cost": 198325.25
+            "cost": 198457.37
           },
           {
             "name": "Unassigned",
@@ -4418,67 +4438,67 @@
           },
           {
             "name": "westeurope",
-            "cost": 19422.45
+            "cost": 19444.15
           },
           {
             "name": "northeurope",
-            "cost": 14099.45
-          },
-          {
-            "name": "uaecentral",
-            "cost": 10540.96
+            "cost": 14337.48
           },
           {
             "name": "All Regions",
-            "cost": 8408.86
+            "cost": 11321.36
           },
           {
-            "name": "EastUS",
-            "cost": 2185.32
+            "name": "uaecentral",
+            "cost": 9445.0
           },
           {
             "name": "swedencentral",
-            "cost": 1834.84
+            "cost": 1820.1
+          },
+          {
+            "name": "EastUS",
+            "cost": 1796.55
           },
           {
             "name": "EastUS2",
-            "cost": 299.74
+            "cost": 309.14
           },
           {
             "name": "CentralUS",
-            "cost": 265.16
+            "cost": 275.34
           },
           {
             "name": "WestUS",
-            "cost": 158.67
+            "cost": 104.18
           },
           {
             "name": "southindia",
-            "cost": 50.52
+            "cost": 60.27
           },
           {
             "name": "southeastasia",
-            "cost": 43.72
-          },
-          {
-            "name": "westus2",
-            "cost": 35.03
-          },
-          {
-            "name": "eastasia",
-            "cost": 30.32
+            "cost": 44.25
           },
           {
             "name": "uksouth",
-            "cost": 24.95
+            "cost": 31.55
+          },
+          {
+            "name": "eastasia",
+            "cost": 30.7
+          },
+          {
+            "name": "westus2",
+            "cost": 20.3
           },
           {
             "name": "NorthCentralUs",
-            "cost": 8.96
+            "cost": 15.08
           },
           {
             "name": "westus3",
-            "cost": 3.54
+            "cost": 4.26
           },
           {
             "name": "Europe",
@@ -4486,7 +4506,7 @@
           },
           {
             "name": "centralindia",
-            "cost": 0.06
+            "cost": 0.04
           },
           {
             "name": "canadaeast",
@@ -4508,115 +4528,119 @@
         "dailyTrend": [
           {
             "date": "2026-11-01",
-            "cost": 21398.54
+            "cost": 15348.55
           },
           {
             "date": "2026-11-02",
-            "cost": 7171.95
+            "cost": 1889.45
           },
           {
             "date": "2026-11-03",
-            "cost": 7503.19
+            "cost": 10440.94
           },
           {
             "date": "2026-11-04",
-            "cost": 7953.99
+            "cost": 12792.48
           },
           {
             "date": "2026-11-05",
-            "cost": 1827.53
+            "cost": 5892.3
           },
           {
             "date": "2026-11-06",
-            "cost": 26883.67
+            "cost": 29366.18
           },
           {
             "date": "2026-11-07",
-            "cost": 2738.23
+            "cost": 3514.4
           },
           {
             "date": "2026-11-08",
-            "cost": 5241.19
+            "cost": 1283.63
           },
           {
             "date": "2026-11-09",
-            "cost": 1878.71
+            "cost": 4572.12
           },
           {
             "date": "2026-11-10",
-            "cost": 6292.42
+            "cost": 3902.98
           },
           {
             "date": "2026-11-11",
-            "cost": 4667.3
+            "cost": 7123.76
           },
           {
             "date": "2026-11-12",
-            "cost": 8059.43
+            "cost": 5913.69
           },
           {
             "date": "2026-11-13",
-            "cost": 14443.53
+            "cost": 9029.64
           },
           {
             "date": "2026-11-14",
-            "cost": 7138.73
+            "cost": 5493.96
           },
           {
             "date": "2026-11-15",
-            "cost": 33001.59
+            "cost": 34513.97
           },
           {
             "date": "2026-11-16",
-            "cost": 5530.17
+            "cost": 2692.2
           },
           {
             "date": "2026-11-17",
-            "cost": 9763.97
+            "cost": 3239.88
           },
           {
             "date": "2026-11-18",
-            "cost": 8929.03
+            "cost": 3565.11
           },
           {
             "date": "2026-11-19",
-            "cost": 11078.04
+            "cost": 15603.43
           },
           {
             "date": "2026-11-20",
-            "cost": 1612.29
+            "cost": 5815.21
           },
           {
             "date": "2026-11-21",
-            "cost": 95909.72
+            "cost": 96619.47
           },
           {
             "date": "2026-11-22",
-            "cost": 7808.14
+            "cost": 14056.18
           },
           {
             "date": "2026-11-23",
-            "cost": 1353.56
+            "cost": 2551.62
           },
           {
             "date": "2026-11-24",
-            "cost": 1967.19
+            "cost": 5843.58
           },
           {
             "date": "2026-11-25",
-            "cost": 1918.71
+            "cost": 11727.56
           },
           {
             "date": "2026-11-26",
-            "cost": 8525.71
+            "cost": 2740.98
           },
           {
             "date": "2026-11-27",
-            "cost": 2086.45
+            "cost": 5828.3
           },
           {
             "date": "2026-11-28",
-            "cost": 11850.79
+            "cost": 2226.98
+          },
+          {
+            "date": "2026-11-29",
+            "cost": 2724.53
           }
         ],
         "topResources": [
@@ -4681,6 +4705,18 @@
             "region": "uaenorth"
           },
           {
+            "cost": 11212.42,
+            "clientKey": "etihad",
+            "clientName": "Etihad Airways",
+            "month": "2026-11",
+            "resourceName": "stedpprod",
+            "resourceId": "/subscriptions/8222ce10-b482-4ac7-9874-73177da43423/resourceGroups/rg-edp-prod-data-storage-platform/providers/Microsoft.Storage/storageAccounts/stedpprod",
+            "subscriptionName": "EDP2 PROD",
+            "resourceGroup": "rg-edp-prod-data-storage-platform",
+            "service": "Storage",
+            "region": "uaenorth"
+          },
+          {
             "cost": 8949.5,
             "clientKey": "etihad",
             "clientName": "Etihad Airways",
@@ -4691,18 +4727,6 @@
             "resourceGroup": "Unassigned",
             "service": "Azure Synapse Analytics",
             "region": "northeurope"
-          },
-          {
-            "cost": 7785.01,
-            "clientKey": "etihad",
-            "clientName": "Etihad Airways",
-            "month": "2026-11",
-            "resourceName": "stedpprod",
-            "resourceId": "/subscriptions/8222ce10-b482-4ac7-9874-73177da43423/resourceGroups/rg-edp-prod-data-storage-platform/providers/Microsoft.Storage/storageAccounts/stedpprod",
-            "subscriptionName": "EDP2 PROD",
-            "resourceGroup": "rg-edp-prod-data-storage-platform",
-            "service": "Storage",
-            "region": "uaenorth"
           },
           {
             "cost": 7036.48,
@@ -4722,7 +4746,7 @@
             "clientName": "Etihad Airways",
             "month": "2026-11",
             "resourceName": "",
-            "resourceId": "/providers/Microsoft.Capacity/reservationOrders/676f6972-5034-4136-abfe-4fcdf4bfc693/reservations/",
+            "resourceId": "/providers/Microsoft.Capacity/reservationOrders/87017537-77e5-4c01-8d4f-9c48c3944391/reservations/",
             "subscriptionName": "EDP2 PROD",
             "resourceGroup": "Unassigned",
             "service": "Microsoft Fabric",
@@ -4734,7 +4758,7 @@
             "clientName": "Etihad Airways",
             "month": "2026-11",
             "resourceName": "",
-            "resourceId": "/providers/Microsoft.Capacity/reservationOrders/87017537-77e5-4c01-8d4f-9c48c3944391/reservations/",
+            "resourceId": "/providers/Microsoft.Capacity/reservationOrders/676f6972-5034-4136-abfe-4fcdf4bfc693/reservations/",
             "subscriptionName": "EDP2 PROD",
             "resourceGroup": "Unassigned",
             "service": "Microsoft Fabric",
@@ -4753,7 +4777,19 @@
             "region": "uaenorth"
           },
           {
-            "cost": 3493.47,
+            "cost": 3578.22,
+            "clientKey": "etihad",
+            "clientName": "Etihad Airways",
+            "month": "2026-11",
+            "resourceName": "foundry-prod-ai-cp-uaen-02",
+            "resourceId": "/subscriptions/cb6adc14-ada8-4530-ae32-cca4503b33c5/resourceGroups/rg-aicp-uaenorth/providers/Microsoft.CognitiveServices/accounts/foundry-prod-ai-cp-uaen-02",
+            "subscriptionName": "Conversation Platform - PROD",
+            "resourceGroup": "rg-aicp-uaenorth",
+            "service": "SaaS",
+            "region": "All Regions"
+          },
+          {
+            "cost": 3563.28,
             "clientKey": "difc",
             "clientName": "DIFC",
             "month": "2026-11",
@@ -4806,7 +4842,7 @@
             "clientName": "Etihad Airways",
             "month": "2026-11",
             "resourceName": "",
-            "resourceId": "/providers/Microsoft.Capacity/reservationOrders/d2707216-19a1-45ec-9d07-46a136d9fb93/reservations/",
+            "resourceId": "/providers/Microsoft.Capacity/reservationOrders/1cd90b6c-2dde-4580-8236-2569c820bca1/reservations/",
             "subscriptionName": "EDP2 PROD",
             "resourceGroup": "Unassigned",
             "service": "Microsoft Fabric",
@@ -4818,7 +4854,7 @@
             "clientName": "Etihad Airways",
             "month": "2026-11",
             "resourceName": "",
-            "resourceId": "/providers/Microsoft.Capacity/reservationOrders/1cd90b6c-2dde-4580-8236-2569c820bca1/reservations/",
+            "resourceId": "/providers/Microsoft.Capacity/reservationOrders/d2707216-19a1-45ec-9d07-46a136d9fb93/reservations/",
             "subscriptionName": "EDP2 PROD",
             "resourceGroup": "Unassigned",
             "service": "Microsoft Fabric",
@@ -4885,18 +4921,6 @@
             "region": "westeurope"
           },
           {
-            "cost": 2562.95,
-            "clientKey": "etihad",
-            "clientName": "Etihad Airways",
-            "month": "2026-11",
-            "resourceName": "ai-foundry-conv-svc",
-            "resourceId": "/subscriptions/73a0aa03-a5e1-43cc-ac24-36de83ece224/resourceGroups/rg-aics/providers/Microsoft.CognitiveServices/accounts/ai-foundry-conv-svc",
-            "subscriptionName": "AI Hub - PPE",
-            "resourceGroup": "rg-aics",
-            "service": "SaaS",
-            "region": "All Regions"
-          },
-          {
             "cost": 2400.22,
             "clientKey": "difc",
             "clientName": "DIFC",
@@ -4909,251 +4933,251 @@
             "region": "uaenorth"
           },
           {
-            "cost": 2222.3,
+            "cost": 2328.6,
             "clientKey": "etihad",
             "clientName": "Etihad Airways",
             "month": "2026-11",
-            "resourceName": "coworkPOCUsers",
-            "resourceId": "/subscriptions/3c23ba49-ee04-4a66-80e2-3ebffcd96c26/resourceGroups/copilot-credits-rg/providers/Microsoft.PowerPlatform/accounts/coworkPOCUsers",
-            "subscriptionName": "AVD Production",
-            "resourceGroup": "copilot-credits-rg",
-            "service": "Microsoft Copilot Studio",
-            "region": "uaecentral"
+            "resourceName": "ai-foundry-conv-svc",
+            "resourceId": "/subscriptions/73a0aa03-a5e1-43cc-ac24-36de83ece224/resourceGroups/rg-aics/providers/Microsoft.CognitiveServices/accounts/ai-foundry-conv-svc",
+            "subscriptionName": "AI Hub - PPE",
+            "resourceGroup": "rg-aics",
+            "service": "SaaS",
+            "region": "All Regions"
           }
         ]
       }
     }
   },
   "summary": {
-    "totalCost": 324533.77,
+    "totalCost": 326313.1,
     "subscriptionCount": 57,
-    "resourceGroupCount": 1128,
-    "resourceCount": 215670
+    "resourceGroupCount": 1130,
+    "resourceCount": 222583
   },
   "costByClient": [
     {
       "name": "Etihad Airways",
-      "cost": 281943.9
+      "cost": 282874.06
     },
     {
       "name": "DIFC",
-      "cost": 42589.87
+      "cost": 43439.04
     }
   ],
   "costByMonth": [
     {
       "name": "2026-11",
-      "cost": 324533.77
+      "cost": 326313.1
     }
   ],
   "costBySubscription": [
     {
       "name": "EDP2 PROD",
-      "cost": 133393.6
+      "cost": 134364.29
     },
     {
       "name": "Spoke_EY_Digital",
-      "cost": 35964.28
+      "cost": 35723.03
     },
     {
       "name": "Connected Ops",
-      "cost": 33981.63
+      "cost": 34198.65
     },
     {
       "name": "Amadeus Data Platform",
-      "cost": 24824.24
+      "cost": 25264.22
     },
     {
       "name": "Digital",
-      "cost": 18167.63
+      "cost": 18569.69
     },
     {
       "name": "EDP2 PPE",
-      "cost": 8182.48
+      "cost": 8336.36
     },
     {
       "name": "AI Hub - PPE",
-      "cost": 7568.28
+      "cost": 7372.12
     },
     {
       "name": "Copilot Cowork",
       "cost": 7044.76
     },
     {
-      "name": "Dev_Test_EY_Digital",
-      "cost": 6020.99
-    },
-    {
       "name": "InfoSEC-SOC",
-      "cost": 5997.98
+      "cost": 6160.55
     },
     {
-      "name": "PPE_Spoke_EY_Digital",
-      "cost": 4716.2
+      "name": "Dev_Test_EY_Digital",
+      "cost": 5851.54
     },
     {
       "name": "Conversation Platform - PROD",
-      "cost": 4324.84
+      "cost": 5613.5
+    },
+    {
+      "name": "PPE_Spoke_EY_Digital",
+      "cost": 4560.09
     },
     {
       "name": "Enterprise Application BI",
-      "cost": 4085.04
+      "cost": 4105.01
     },
     {
       "name": "Digital Dev/Test",
-      "cost": 3857.83
+      "cost": 3997.0
     },
     {
       "name": "Az Network",
-      "cost": 3363.61
-    },
-    {
-      "name": "AVD Production",
-      "cost": 2609.11
+      "cost": 3486.91
     },
     {
       "name": "AI HUB",
-      "cost": 2417.06
+      "cost": 2509.68
     },
     {
-      "name": "Source Code Management",
-      "cost": 2069.19
-    },
-    {
-      "name": "Managed File Transfer Prod",
-      "cost": 1933.21
-    },
-    {
-      "name": "Connected OPS PPE",
-      "cost": 1682.37
+      "name": "EVS PreProd",
+      "cost": 2196.07
     },
     {
       "name": "Hub_EY_Digital",
-      "cost": 1147.12
+      "cost": 1799.72
     },
     {
-      "name": "SecOps Azure LogsToQRadar",
-      "cost": 1128.65
+      "name": "Source Code Management",
+      "cost": 1678.95
+    },
+    {
+      "name": "AVD Production",
+      "cost": 1626.36
+    },
+    {
+      "name": "Managed File Transfer Prod",
+      "cost": 1426.6
+    },
+    {
+      "name": "Connected OPS PPE",
+      "cost": 1017.07
     },
     {
       "name": "FPR production",
-      "cost": 1057.25
+      "cost": 1014.02
     },
     {
-      "name": "Landing Zone",
-      "cost": 994.86
+      "name": "SecOps Azure LogsToQRadar",
+      "cost": 909.58
     },
     {
       "name": "Crew PDA (F2O)",
-      "cost": 970.51
+      "cost": 881.83
     }
   ],
   "costByService": [
     {
       "name": "Storage",
-      "cost": 82690.34
+      "cost": 86096.5
     },
     {
       "name": "SaaS",
-      "cost": 64516.78
+      "cost": 67515.37
     },
     {
       "name": "Virtual Machines",
-      "cost": 52906.52
+      "cost": 51146.23
     },
     {
       "name": "Azure Synapse Analytics",
-      "cost": 25349.78
+      "cost": 25350.89
     },
     {
       "name": "Microsoft Fabric",
-      "cost": 22135.94
+      "cost": 22135.78
     },
     {
       "name": "Azure Cosmos DB",
-      "cost": 11164.13
-    },
-    {
-      "name": "Microsoft Copilot Studio",
-      "cost": 9555.95
+      "cost": 10859.58
     },
     {
       "name": "Foundry Models",
-      "cost": 9391.51
+      "cost": 9702.71
+    },
+    {
+      "name": "Microsoft Copilot Studio",
+      "cost": 8561.73
     },
     {
       "name": "Azure App Service",
-      "cost": 5265.7
+      "cost": 5578.65
     },
     {
       "name": "Virtual Network",
-      "cost": 4175.95
+      "cost": 3760.72
     },
     {
       "name": "Azure Database for PostgreSQL",
-      "cost": 3622.78
+      "cost": 3657.58
     },
     {
       "name": "Log Analytics",
-      "cost": 3427.31
+      "cost": 3587.12
     },
     {
       "name": "API Management",
-      "cost": 3288.77
-    },
-    {
-      "name": "Foundry Tools",
-      "cost": 2348.68
+      "cost": 3249.01
     },
     {
       "name": "SQL Database",
-      "cost": 2275.76
+      "cost": 2338.0
     },
     {
-      "name": "GitHub",
-      "cost": 2132.46
+      "name": "Foundry Tools",
+      "cost": 2330.25
     },
     {
       "name": "Redis Cache",
-      "cost": 1885.51
+      "cost": 1842.2
     },
     {
-      "name": "Azure Data Factory v2",
-      "cost": 1825.73
+      "name": "GitHub",
+      "cost": 1742.22
     },
     {
       "name": "Application Gateway",
-      "cost": 1787.15
+      "cost": 1573.96
     },
     {
       "name": "Load Balancer",
-      "cost": 1643.11
+      "cost": 1460.17
     },
     {
-      "name": "Event Hubs",
-      "cost": 1409.65
+      "name": "Azure Data Factory v2",
+      "cost": 1391.9
     },
     {
       "name": "Microsoft Graph data connect",
-      "cost": 1041.0
+      "cost": 1048.5
     },
     {
       "name": "Azure Bastion",
-      "cost": 943.88
-    },
-    {
-      "name": "Azure Front Door Service",
-      "cost": 905.19
+      "cost": 896.4
     },
     {
       "name": "Azure Firewall",
-      "cost": 846.09
+      "cost": 876.66
+    },
+    {
+      "name": "Event Hubs",
+      "cost": 843.26
+    },
+    {
+      "name": "Azure Front Door Service",
+      "cost": 832.06
     }
   ],
   "costByResourceGroup": [
     {
       "name": "Unassigned",
-      "cost": 150041.32
+      "cost": 149816.06
     },
     {
       "name": "ComplexEventProcessingMonthlyBilling",
@@ -5164,32 +5188,28 @@
       "cost": 25000.0
     },
     {
-      "name": "copilot-credits-rg",
-      "cost": 9555.23
-    },
-    {
       "name": "rg-edp-prod-data-storage-platform",
-      "cost": 7794.45
+      "cost": 11221.17
     },
     {
-      "name": "IS_Foundry",
-      "cost": 3503.4
+      "name": "copilot-credits-rg",
+      "cost": 8561.01
     },
     {
       "name": "rg-aicp-uaenorth",
-      "cost": 3134.12
+      "cost": 4645.97
     },
     {
-      "name": "DATABRICKS-RG-AZDB-EDM-UC-PROD-UAENORTH-QY3FIRUAEXHBI",
-      "cost": 2724.85
-    },
-    {
-      "name": "rg-aics",
-      "cost": 2595.82
+      "name": "IS_Foundry",
+      "cost": 3573.21
     },
     {
       "name": "rg-compliancesentinel",
-      "cost": 2558.18
+      "cost": 2569.63
+    },
+    {
+      "name": "DATABRICKS-RG-AZDB-EDM-UC-PROD-UAENORTH-QY3FIRUAEXHBI",
+      "cost": 2521.61
     },
     {
       "name": "rg-lens",
@@ -5197,65 +5217,69 @@
     },
     {
       "name": "rg-edp-cops-prod-realtime-ingest-process-platform",
-      "cost": 2273.73
+      "cost": 2399.4
+    },
+    {
+      "name": "rg-aics",
+      "cost": 2339.8
     },
     {
       "name": "rg-aicp",
-      "cost": 2233.25
-    },
-    {
-      "name": "PRODUCTION",
-      "cost": 2002.27
-    },
-    {
-      "name": "rg-edp-prod-data-serving-platform",
-      "cost": 1961.94
-    },
-    {
-      "name": "rg-net01",
-      "cost": 1731.33
-    },
-    {
-      "name": "rg-govservices",
-      "cost": 1651.63
+      "cost": 2265.44
     },
     {
       "name": "central-infosec-ms-weu",
-      "cost": 1553.68
+      "cost": 2119.93
     },
     {
-      "name": "RG-MFT-PROD-INGEST",
-      "cost": 1526.85
+      "name": "PRODUCTION",
+      "cost": 2006.25
+    },
+    {
+      "name": "rg-zella-stage",
+      "cost": 1992.48
+    },
+    {
+      "name": "rg-net01",
+      "cost": 1794.71
+    },
+    {
+      "name": "rg-govservices",
+      "cost": 1667.6
+    },
+    {
+      "name": "rg-edp-prod-data-serving-platform",
+      "cost": 1466.89
     },
     {
       "name": "rg-aiprospecting",
-      "cost": 1352.11
+      "cost": 1402.0
     },
     {
       "name": "rg-spaces",
-      "cost": 1321.63
+      "cost": 1369.23
     },
     {
       "name": "rg-intelligenceonboarding",
-      "cost": 1276.35
+      "cost": 1284.34
     },
     {
       "name": "rg-venuebooking",
-      "cost": 1231.77
+      "cost": 1277.84
     },
     {
-      "name": "DATABRICKS-RG-AZDB-EDP-PROD-UAENORTH-BODBWEMHHFHVM",
-      "cost": 1093.72
+      "name": "RG-EDP-DATA-SERVING-TABLEAU-PLATFORM",
+      "cost": 1214.48
     },
     {
-      "name": "DATABRICKS-RG-AZDB-EDPPROD-COPS-UAENORTH-YR5GMPTO4HLYM",
-      "cost": 1066.34
+      "name": "rg-uaen-prod-1a_ingest_analytics-cmg",
+      "cost": 1209.16
     }
   ],
   "costByRegion": [
     {
       "name": "uaenorth",
-      "cost": 198325.25
+      "cost": 198457.37
     },
     {
       "name": "Unassigned",
@@ -5263,67 +5287,67 @@
     },
     {
       "name": "westeurope",
-      "cost": 19422.45
+      "cost": 19444.15
     },
     {
       "name": "northeurope",
-      "cost": 14099.45
-    },
-    {
-      "name": "uaecentral",
-      "cost": 10540.96
+      "cost": 14337.48
     },
     {
       "name": "All Regions",
-      "cost": 8408.86
+      "cost": 11321.36
     },
     {
-      "name": "EastUS",
-      "cost": 2185.32
+      "name": "uaecentral",
+      "cost": 9445.0
     },
     {
       "name": "swedencentral",
-      "cost": 1834.84
+      "cost": 1820.1
+    },
+    {
+      "name": "EastUS",
+      "cost": 1796.55
     },
     {
       "name": "EastUS2",
-      "cost": 299.74
+      "cost": 309.14
     },
     {
       "name": "CentralUS",
-      "cost": 265.16
+      "cost": 275.34
     },
     {
       "name": "WestUS",
-      "cost": 158.67
+      "cost": 104.18
     },
     {
       "name": "southindia",
-      "cost": 50.52
+      "cost": 60.27
     },
     {
       "name": "southeastasia",
-      "cost": 43.72
-    },
-    {
-      "name": "westus2",
-      "cost": 35.03
-    },
-    {
-      "name": "eastasia",
-      "cost": 30.32
+      "cost": 44.25
     },
     {
       "name": "uksouth",
-      "cost": 24.95
+      "cost": 31.55
+    },
+    {
+      "name": "eastasia",
+      "cost": 30.7
+    },
+    {
+      "name": "westus2",
+      "cost": 20.3
     },
     {
       "name": "NorthCentralUs",
-      "cost": 8.96
+      "cost": 15.08
     },
     {
       "name": "westus3",
-      "cost": 3.54
+      "cost": 4.26
     },
     {
       "name": "Europe",
@@ -5331,7 +5355,7 @@
     },
     {
       "name": "centralindia",
-      "cost": 0.06
+      "cost": 0.04
     },
     {
       "name": "canadaeast",
@@ -5353,115 +5377,119 @@
   "dailyTrend": [
     {
       "date": "2026-11-01",
-      "cost": 21398.54
+      "cost": 15348.55
     },
     {
       "date": "2026-11-02",
-      "cost": 7171.95
+      "cost": 1889.45
     },
     {
       "date": "2026-11-03",
-      "cost": 7503.19
+      "cost": 10440.94
     },
     {
       "date": "2026-11-04",
-      "cost": 7953.99
+      "cost": 12792.48
     },
     {
       "date": "2026-11-05",
-      "cost": 1827.53
+      "cost": 5892.3
     },
     {
       "date": "2026-11-06",
-      "cost": 26883.67
+      "cost": 29366.18
     },
     {
       "date": "2026-11-07",
-      "cost": 2738.23
+      "cost": 3514.4
     },
     {
       "date": "2026-11-08",
-      "cost": 5241.19
+      "cost": 1283.63
     },
     {
       "date": "2026-11-09",
-      "cost": 1878.71
+      "cost": 4572.12
     },
     {
       "date": "2026-11-10",
-      "cost": 6292.42
+      "cost": 3902.98
     },
     {
       "date": "2026-11-11",
-      "cost": 4667.3
+      "cost": 7123.76
     },
     {
       "date": "2026-11-12",
-      "cost": 8059.43
+      "cost": 5913.69
     },
     {
       "date": "2026-11-13",
-      "cost": 14443.53
+      "cost": 9029.64
     },
     {
       "date": "2026-11-14",
-      "cost": 7138.73
+      "cost": 5493.96
     },
     {
       "date": "2026-11-15",
-      "cost": 33001.59
+      "cost": 34513.97
     },
     {
       "date": "2026-11-16",
-      "cost": 5530.17
+      "cost": 2692.2
     },
     {
       "date": "2026-11-17",
-      "cost": 9763.97
+      "cost": 3239.88
     },
     {
       "date": "2026-11-18",
-      "cost": 8929.03
+      "cost": 3565.11
     },
     {
       "date": "2026-11-19",
-      "cost": 11078.04
+      "cost": 15603.43
     },
     {
       "date": "2026-11-20",
-      "cost": 1612.29
+      "cost": 5815.21
     },
     {
       "date": "2026-11-21",
-      "cost": 95909.72
+      "cost": 96619.47
     },
     {
       "date": "2026-11-22",
-      "cost": 7808.14
+      "cost": 14056.18
     },
     {
       "date": "2026-11-23",
-      "cost": 1353.56
+      "cost": 2551.62
     },
     {
       "date": "2026-11-24",
-      "cost": 1967.19
+      "cost": 5843.58
     },
     {
       "date": "2026-11-25",
-      "cost": 1918.71
+      "cost": 11727.56
     },
     {
       "date": "2026-11-26",
-      "cost": 8525.71
+      "cost": 2740.98
     },
     {
       "date": "2026-11-27",
-      "cost": 2086.45
+      "cost": 5828.3
     },
     {
       "date": "2026-11-28",
-      "cost": 11850.79
+      "cost": 2226.98
+    },
+    {
+      "date": "2026-11-29",
+      "cost": 2724.53
     }
   ],
   "topResources": [
@@ -5526,6 +5554,18 @@
       "region": "uaenorth"
     },
     {
+      "cost": 11212.42,
+      "clientKey": "etihad",
+      "clientName": "Etihad Airways",
+      "month": "2026-11",
+      "resourceName": "stedpprod",
+      "resourceId": "/subscriptions/8222ce10-b482-4ac7-9874-73177da43423/resourceGroups/rg-edp-prod-data-storage-platform/providers/Microsoft.Storage/storageAccounts/stedpprod",
+      "subscriptionName": "EDP2 PROD",
+      "resourceGroup": "rg-edp-prod-data-storage-platform",
+      "service": "Storage",
+      "region": "uaenorth"
+    },
+    {
       "cost": 8949.5,
       "clientKey": "etihad",
       "clientName": "Etihad Airways",
@@ -5536,18 +5576,6 @@
       "resourceGroup": "Unassigned",
       "service": "Azure Synapse Analytics",
       "region": "northeurope"
-    },
-    {
-      "cost": 7785.01,
-      "clientKey": "etihad",
-      "clientName": "Etihad Airways",
-      "month": "2026-11",
-      "resourceName": "stedpprod",
-      "resourceId": "/subscriptions/8222ce10-b482-4ac7-9874-73177da43423/resourceGroups/rg-edp-prod-data-storage-platform/providers/Microsoft.Storage/storageAccounts/stedpprod",
-      "subscriptionName": "EDP2 PROD",
-      "resourceGroup": "rg-edp-prod-data-storage-platform",
-      "service": "Storage",
-      "region": "uaenorth"
     },
     {
       "cost": 7036.48,
@@ -5567,7 +5595,7 @@
       "clientName": "Etihad Airways",
       "month": "2026-11",
       "resourceName": "",
-      "resourceId": "/providers/Microsoft.Capacity/reservationOrders/676f6972-5034-4136-abfe-4fcdf4bfc693/reservations/",
+      "resourceId": "/providers/Microsoft.Capacity/reservationOrders/87017537-77e5-4c01-8d4f-9c48c3944391/reservations/",
       "subscriptionName": "EDP2 PROD",
       "resourceGroup": "Unassigned",
       "service": "Microsoft Fabric",
@@ -5579,7 +5607,7 @@
       "clientName": "Etihad Airways",
       "month": "2026-11",
       "resourceName": "",
-      "resourceId": "/providers/Microsoft.Capacity/reservationOrders/87017537-77e5-4c01-8d4f-9c48c3944391/reservations/",
+      "resourceId": "/providers/Microsoft.Capacity/reservationOrders/676f6972-5034-4136-abfe-4fcdf4bfc693/reservations/",
       "subscriptionName": "EDP2 PROD",
       "resourceGroup": "Unassigned",
       "service": "Microsoft Fabric",
@@ -5598,7 +5626,19 @@
       "region": "uaenorth"
     },
     {
-      "cost": 3493.47,
+      "cost": 3578.22,
+      "clientKey": "etihad",
+      "clientName": "Etihad Airways",
+      "month": "2026-11",
+      "resourceName": "foundry-prod-ai-cp-uaen-02",
+      "resourceId": "/subscriptions/cb6adc14-ada8-4530-ae32-cca4503b33c5/resourceGroups/rg-aicp-uaenorth/providers/Microsoft.CognitiveServices/accounts/foundry-prod-ai-cp-uaen-02",
+      "subscriptionName": "Conversation Platform - PROD",
+      "resourceGroup": "rg-aicp-uaenorth",
+      "service": "SaaS",
+      "region": "All Regions"
+    },
+    {
+      "cost": 3563.28,
       "clientKey": "difc",
       "clientName": "DIFC",
       "month": "2026-11",
@@ -5651,7 +5691,7 @@
       "clientName": "Etihad Airways",
       "month": "2026-11",
       "resourceName": "",
-      "resourceId": "/providers/Microsoft.Capacity/reservationOrders/d2707216-19a1-45ec-9d07-46a136d9fb93/reservations/",
+      "resourceId": "/providers/Microsoft.Capacity/reservationOrders/1cd90b6c-2dde-4580-8236-2569c820bca1/reservations/",
       "subscriptionName": "EDP2 PROD",
       "resourceGroup": "Unassigned",
       "service": "Microsoft Fabric",
@@ -5663,7 +5703,7 @@
       "clientName": "Etihad Airways",
       "month": "2026-11",
       "resourceName": "",
-      "resourceId": "/providers/Microsoft.Capacity/reservationOrders/1cd90b6c-2dde-4580-8236-2569c820bca1/reservations/",
+      "resourceId": "/providers/Microsoft.Capacity/reservationOrders/d2707216-19a1-45ec-9d07-46a136d9fb93/reservations/",
       "subscriptionName": "EDP2 PROD",
       "resourceGroup": "Unassigned",
       "service": "Microsoft Fabric",
@@ -5730,18 +5770,6 @@
       "region": "westeurope"
     },
     {
-      "cost": 2562.95,
-      "clientKey": "etihad",
-      "clientName": "Etihad Airways",
-      "month": "2026-11",
-      "resourceName": "ai-foundry-conv-svc",
-      "resourceId": "/subscriptions/73a0aa03-a5e1-43cc-ac24-36de83ece224/resourceGroups/rg-aics/providers/Microsoft.CognitiveServices/accounts/ai-foundry-conv-svc",
-      "subscriptionName": "AI Hub - PPE",
-      "resourceGroup": "rg-aics",
-      "service": "SaaS",
-      "region": "All Regions"
-    },
-    {
       "cost": 2400.22,
       "clientKey": "difc",
       "clientName": "DIFC",
@@ -5754,25 +5782,25 @@
       "region": "uaenorth"
     },
     {
-      "cost": 2222.3,
+      "cost": 2328.6,
       "clientKey": "etihad",
       "clientName": "Etihad Airways",
       "month": "2026-11",
-      "resourceName": "coworkPOCUsers",
-      "resourceId": "/subscriptions/3c23ba49-ee04-4a66-80e2-3ebffcd96c26/resourceGroups/copilot-credits-rg/providers/Microsoft.PowerPlatform/accounts/coworkPOCUsers",
-      "subscriptionName": "AVD Production",
-      "resourceGroup": "copilot-credits-rg",
-      "service": "Microsoft Copilot Studio",
-      "region": "uaecentral"
+      "resourceName": "ai-foundry-conv-svc",
+      "resourceId": "/subscriptions/73a0aa03-a5e1-43cc-ac24-36de83ece224/resourceGroups/rg-aics/providers/Microsoft.CognitiveServices/accounts/ai-foundry-conv-svc",
+      "subscriptionName": "AI Hub - PPE",
+      "resourceGroup": "rg-aics",
+      "service": "SaaS",
+      "region": "All Regions"
     }
   ],
   "months": {
     "2026-11": {
       "summary": {
-        "totalCost": 324533.77,
+        "totalCost": 326313.1,
         "subscriptionCount": 57,
-        "resourceGroupCount": 1128,
-        "resourceCount": 215670
+        "resourceGroupCount": 1130,
+        "resourceCount": 222583
       },
       "monthList": [
         "2026-11"
@@ -5780,227 +5808,227 @@
       "costByClient": [
         {
           "name": "Etihad Airways",
-          "cost": 281943.9
+          "cost": 282874.06
         },
         {
           "name": "DIFC",
-          "cost": 42589.87
+          "cost": 43439.04
         }
       ],
       "costByMonth": [
         {
           "name": "2026-11",
-          "cost": 324533.77
+          "cost": 326313.1
         }
       ],
       "costBySubscription": [
         {
           "name": "EDP2 PROD",
-          "cost": 133393.6
+          "cost": 134364.29
         },
         {
           "name": "Spoke_EY_Digital",
-          "cost": 35964.28
+          "cost": 35723.03
         },
         {
           "name": "Connected Ops",
-          "cost": 33981.63
+          "cost": 34198.65
         },
         {
           "name": "Amadeus Data Platform",
-          "cost": 24824.24
+          "cost": 25264.22
         },
         {
           "name": "Digital",
-          "cost": 18167.63
+          "cost": 18569.69
         },
         {
           "name": "EDP2 PPE",
-          "cost": 8182.48
+          "cost": 8336.36
         },
         {
           "name": "AI Hub - PPE",
-          "cost": 7568.28
+          "cost": 7372.12
         },
         {
           "name": "Copilot Cowork",
           "cost": 7044.76
         },
         {
-          "name": "Dev_Test_EY_Digital",
-          "cost": 6020.99
-        },
-        {
           "name": "InfoSEC-SOC",
-          "cost": 5997.98
+          "cost": 6160.55
         },
         {
-          "name": "PPE_Spoke_EY_Digital",
-          "cost": 4716.2
+          "name": "Dev_Test_EY_Digital",
+          "cost": 5851.54
         },
         {
           "name": "Conversation Platform - PROD",
-          "cost": 4324.84
+          "cost": 5613.5
+        },
+        {
+          "name": "PPE_Spoke_EY_Digital",
+          "cost": 4560.09
         },
         {
           "name": "Enterprise Application BI",
-          "cost": 4085.04
+          "cost": 4105.01
         },
         {
           "name": "Digital Dev/Test",
-          "cost": 3857.83
+          "cost": 3997.0
         },
         {
           "name": "Az Network",
-          "cost": 3363.61
-        },
-        {
-          "name": "AVD Production",
-          "cost": 2609.11
+          "cost": 3486.91
         },
         {
           "name": "AI HUB",
-          "cost": 2417.06
+          "cost": 2509.68
         },
         {
-          "name": "Source Code Management",
-          "cost": 2069.19
-        },
-        {
-          "name": "Managed File Transfer Prod",
-          "cost": 1933.21
-        },
-        {
-          "name": "Connected OPS PPE",
-          "cost": 1682.37
+          "name": "EVS PreProd",
+          "cost": 2196.07
         },
         {
           "name": "Hub_EY_Digital",
-          "cost": 1147.12
+          "cost": 1799.72
         },
         {
-          "name": "SecOps Azure LogsToQRadar",
-          "cost": 1128.65
+          "name": "Source Code Management",
+          "cost": 1678.95
+        },
+        {
+          "name": "AVD Production",
+          "cost": 1626.36
+        },
+        {
+          "name": "Managed File Transfer Prod",
+          "cost": 1426.6
+        },
+        {
+          "name": "Connected OPS PPE",
+          "cost": 1017.07
         },
         {
           "name": "FPR production",
-          "cost": 1057.25
+          "cost": 1014.02
         },
         {
-          "name": "Landing Zone",
-          "cost": 994.86
+          "name": "SecOps Azure LogsToQRadar",
+          "cost": 909.58
         },
         {
           "name": "Crew PDA (F2O)",
-          "cost": 970.51
+          "cost": 881.83
         }
       ],
       "costByService": [
         {
           "name": "Storage",
-          "cost": 82690.34
+          "cost": 86096.5
         },
         {
           "name": "SaaS",
-          "cost": 64516.78
+          "cost": 67515.37
         },
         {
           "name": "Virtual Machines",
-          "cost": 52906.52
+          "cost": 51146.23
         },
         {
           "name": "Azure Synapse Analytics",
-          "cost": 25349.78
+          "cost": 25350.89
         },
         {
           "name": "Microsoft Fabric",
-          "cost": 22135.94
+          "cost": 22135.78
         },
         {
           "name": "Azure Cosmos DB",
-          "cost": 11164.13
-        },
-        {
-          "name": "Microsoft Copilot Studio",
-          "cost": 9555.95
+          "cost": 10859.58
         },
         {
           "name": "Foundry Models",
-          "cost": 9391.51
+          "cost": 9702.71
+        },
+        {
+          "name": "Microsoft Copilot Studio",
+          "cost": 8561.73
         },
         {
           "name": "Azure App Service",
-          "cost": 5265.7
+          "cost": 5578.65
         },
         {
           "name": "Virtual Network",
-          "cost": 4175.95
+          "cost": 3760.72
         },
         {
           "name": "Azure Database for PostgreSQL",
-          "cost": 3622.78
+          "cost": 3657.58
         },
         {
           "name": "Log Analytics",
-          "cost": 3427.31
+          "cost": 3587.12
         },
         {
           "name": "API Management",
-          "cost": 3288.77
-        },
-        {
-          "name": "Foundry Tools",
-          "cost": 2348.68
+          "cost": 3249.01
         },
         {
           "name": "SQL Database",
-          "cost": 2275.76
+          "cost": 2338.0
         },
         {
-          "name": "GitHub",
-          "cost": 2132.46
+          "name": "Foundry Tools",
+          "cost": 2330.25
         },
         {
           "name": "Redis Cache",
-          "cost": 1885.51
+          "cost": 1842.2
         },
         {
-          "name": "Azure Data Factory v2",
-          "cost": 1825.73
+          "name": "GitHub",
+          "cost": 1742.22
         },
         {
           "name": "Application Gateway",
-          "cost": 1787.15
+          "cost": 1573.96
         },
         {
           "name": "Load Balancer",
-          "cost": 1643.11
+          "cost": 1460.17
         },
         {
-          "name": "Event Hubs",
-          "cost": 1409.65
+          "name": "Azure Data Factory v2",
+          "cost": 1391.9
         },
         {
           "name": "Microsoft Graph data connect",
-          "cost": 1041.0
+          "cost": 1048.5
         },
         {
           "name": "Azure Bastion",
-          "cost": 943.88
-        },
-        {
-          "name": "Azure Front Door Service",
-          "cost": 905.19
+          "cost": 896.4
         },
         {
           "name": "Azure Firewall",
-          "cost": 846.09
+          "cost": 876.66
+        },
+        {
+          "name": "Event Hubs",
+          "cost": 843.26
+        },
+        {
+          "name": "Azure Front Door Service",
+          "cost": 832.06
         }
       ],
       "costByResourceGroup": [
         {
           "name": "Unassigned",
-          "cost": 150041.32
+          "cost": 149816.06
         },
         {
           "name": "ComplexEventProcessingMonthlyBilling",
@@ -6011,32 +6039,28 @@
           "cost": 25000.0
         },
         {
-          "name": "copilot-credits-rg",
-          "cost": 9555.23
-        },
-        {
           "name": "rg-edp-prod-data-storage-platform",
-          "cost": 7794.45
+          "cost": 11221.17
         },
         {
-          "name": "IS_Foundry",
-          "cost": 3503.4
+          "name": "copilot-credits-rg",
+          "cost": 8561.01
         },
         {
           "name": "rg-aicp-uaenorth",
-          "cost": 3134.12
+          "cost": 4645.97
         },
         {
-          "name": "DATABRICKS-RG-AZDB-EDM-UC-PROD-UAENORTH-QY3FIRUAEXHBI",
-          "cost": 2724.85
-        },
-        {
-          "name": "rg-aics",
-          "cost": 2595.82
+          "name": "IS_Foundry",
+          "cost": 3573.21
         },
         {
           "name": "rg-compliancesentinel",
-          "cost": 2558.18
+          "cost": 2569.63
+        },
+        {
+          "name": "DATABRICKS-RG-AZDB-EDM-UC-PROD-UAENORTH-QY3FIRUAEXHBI",
+          "cost": 2521.61
         },
         {
           "name": "rg-lens",
@@ -6044,65 +6068,69 @@
         },
         {
           "name": "rg-edp-cops-prod-realtime-ingest-process-platform",
-          "cost": 2273.73
+          "cost": 2399.4
+        },
+        {
+          "name": "rg-aics",
+          "cost": 2339.8
         },
         {
           "name": "rg-aicp",
-          "cost": 2233.25
-        },
-        {
-          "name": "PRODUCTION",
-          "cost": 2002.27
-        },
-        {
-          "name": "rg-edp-prod-data-serving-platform",
-          "cost": 1961.94
-        },
-        {
-          "name": "rg-net01",
-          "cost": 1731.33
-        },
-        {
-          "name": "rg-govservices",
-          "cost": 1651.63
+          "cost": 2265.44
         },
         {
           "name": "central-infosec-ms-weu",
-          "cost": 1553.68
+          "cost": 2119.93
         },
         {
-          "name": "RG-MFT-PROD-INGEST",
-          "cost": 1526.85
+          "name": "PRODUCTION",
+          "cost": 2006.25
+        },
+        {
+          "name": "rg-zella-stage",
+          "cost": 1992.48
+        },
+        {
+          "name": "rg-net01",
+          "cost": 1794.71
+        },
+        {
+          "name": "rg-govservices",
+          "cost": 1667.6
+        },
+        {
+          "name": "rg-edp-prod-data-serving-platform",
+          "cost": 1466.89
         },
         {
           "name": "rg-aiprospecting",
-          "cost": 1352.11
+          "cost": 1402.0
         },
         {
           "name": "rg-spaces",
-          "cost": 1321.63
+          "cost": 1369.23
         },
         {
           "name": "rg-intelligenceonboarding",
-          "cost": 1276.35
+          "cost": 1284.34
         },
         {
           "name": "rg-venuebooking",
-          "cost": 1231.77
+          "cost": 1277.84
         },
         {
-          "name": "DATABRICKS-RG-AZDB-EDP-PROD-UAENORTH-BODBWEMHHFHVM",
-          "cost": 1093.72
+          "name": "RG-EDP-DATA-SERVING-TABLEAU-PLATFORM",
+          "cost": 1214.48
         },
         {
-          "name": "DATABRICKS-RG-AZDB-EDPPROD-COPS-UAENORTH-YR5GMPTO4HLYM",
-          "cost": 1066.34
+          "name": "rg-uaen-prod-1a_ingest_analytics-cmg",
+          "cost": 1209.16
         }
       ],
       "costByRegion": [
         {
           "name": "uaenorth",
-          "cost": 198325.25
+          "cost": 198457.37
         },
         {
           "name": "Unassigned",
@@ -6110,67 +6138,67 @@
         },
         {
           "name": "westeurope",
-          "cost": 19422.45
+          "cost": 19444.15
         },
         {
           "name": "northeurope",
-          "cost": 14099.45
-        },
-        {
-          "name": "uaecentral",
-          "cost": 10540.96
+          "cost": 14337.48
         },
         {
           "name": "All Regions",
-          "cost": 8408.86
+          "cost": 11321.36
         },
         {
-          "name": "EastUS",
-          "cost": 2185.32
+          "name": "uaecentral",
+          "cost": 9445.0
         },
         {
           "name": "swedencentral",
-          "cost": 1834.84
+          "cost": 1820.1
+        },
+        {
+          "name": "EastUS",
+          "cost": 1796.55
         },
         {
           "name": "EastUS2",
-          "cost": 299.74
+          "cost": 309.14
         },
         {
           "name": "CentralUS",
-          "cost": 265.16
+          "cost": 275.34
         },
         {
           "name": "WestUS",
-          "cost": 158.67
+          "cost": 104.18
         },
         {
           "name": "southindia",
-          "cost": 50.52
+          "cost": 60.27
         },
         {
           "name": "southeastasia",
-          "cost": 43.72
-        },
-        {
-          "name": "westus2",
-          "cost": 35.03
-        },
-        {
-          "name": "eastasia",
-          "cost": 30.32
+          "cost": 44.25
         },
         {
           "name": "uksouth",
-          "cost": 24.95
+          "cost": 31.55
+        },
+        {
+          "name": "eastasia",
+          "cost": 30.7
+        },
+        {
+          "name": "westus2",
+          "cost": 20.3
         },
         {
           "name": "NorthCentralUs",
-          "cost": 8.96
+          "cost": 15.08
         },
         {
           "name": "westus3",
-          "cost": 3.54
+          "cost": 4.26
         },
         {
           "name": "Europe",
@@ -6178,7 +6206,7 @@
         },
         {
           "name": "centralindia",
-          "cost": 0.06
+          "cost": 0.04
         },
         {
           "name": "canadaeast",
@@ -6200,115 +6228,119 @@
       "dailyTrend": [
         {
           "date": "2026-11-01",
-          "cost": 21398.54
+          "cost": 15348.55
         },
         {
           "date": "2026-11-02",
-          "cost": 7171.95
+          "cost": 1889.45
         },
         {
           "date": "2026-11-03",
-          "cost": 7503.19
+          "cost": 10440.94
         },
         {
           "date": "2026-11-04",
-          "cost": 7953.99
+          "cost": 12792.48
         },
         {
           "date": "2026-11-05",
-          "cost": 1827.53
+          "cost": 5892.3
         },
         {
           "date": "2026-11-06",
-          "cost": 26883.67
+          "cost": 29366.18
         },
         {
           "date": "2026-11-07",
-          "cost": 2738.23
+          "cost": 3514.4
         },
         {
           "date": "2026-11-08",
-          "cost": 5241.19
+          "cost": 1283.63
         },
         {
           "date": "2026-11-09",
-          "cost": 1878.71
+          "cost": 4572.12
         },
         {
           "date": "2026-11-10",
-          "cost": 6292.42
+          "cost": 3902.98
         },
         {
           "date": "2026-11-11",
-          "cost": 4667.3
+          "cost": 7123.76
         },
         {
           "date": "2026-11-12",
-          "cost": 8059.43
+          "cost": 5913.69
         },
         {
           "date": "2026-11-13",
-          "cost": 14443.53
+          "cost": 9029.64
         },
         {
           "date": "2026-11-14",
-          "cost": 7138.73
+          "cost": 5493.96
         },
         {
           "date": "2026-11-15",
-          "cost": 33001.59
+          "cost": 34513.97
         },
         {
           "date": "2026-11-16",
-          "cost": 5530.17
+          "cost": 2692.2
         },
         {
           "date": "2026-11-17",
-          "cost": 9763.97
+          "cost": 3239.88
         },
         {
           "date": "2026-11-18",
-          "cost": 8929.03
+          "cost": 3565.11
         },
         {
           "date": "2026-11-19",
-          "cost": 11078.04
+          "cost": 15603.43
         },
         {
           "date": "2026-11-20",
-          "cost": 1612.29
+          "cost": 5815.21
         },
         {
           "date": "2026-11-21",
-          "cost": 95909.72
+          "cost": 96619.47
         },
         {
           "date": "2026-11-22",
-          "cost": 7808.14
+          "cost": 14056.18
         },
         {
           "date": "2026-11-23",
-          "cost": 1353.56
+          "cost": 2551.62
         },
         {
           "date": "2026-11-24",
-          "cost": 1967.19
+          "cost": 5843.58
         },
         {
           "date": "2026-11-25",
-          "cost": 1918.71
+          "cost": 11727.56
         },
         {
           "date": "2026-11-26",
-          "cost": 8525.71
+          "cost": 2740.98
         },
         {
           "date": "2026-11-27",
-          "cost": 2086.45
+          "cost": 5828.3
         },
         {
           "date": "2026-11-28",
-          "cost": 11850.79
+          "cost": 2226.98
+        },
+        {
+          "date": "2026-11-29",
+          "cost": 2724.53
         }
       ],
       "topResources": [
@@ -6373,6 +6405,18 @@
           "region": "uaenorth"
         },
         {
+          "cost": 11212.42,
+          "clientKey": "etihad",
+          "clientName": "Etihad Airways",
+          "month": "2026-11",
+          "resourceName": "stedpprod",
+          "resourceId": "/subscriptions/8222ce10-b482-4ac7-9874-73177da43423/resourceGroups/rg-edp-prod-data-storage-platform/providers/Microsoft.Storage/storageAccounts/stedpprod",
+          "subscriptionName": "EDP2 PROD",
+          "resourceGroup": "rg-edp-prod-data-storage-platform",
+          "service": "Storage",
+          "region": "uaenorth"
+        },
+        {
           "cost": 8949.5,
           "clientKey": "etihad",
           "clientName": "Etihad Airways",
@@ -6383,18 +6427,6 @@
           "resourceGroup": "Unassigned",
           "service": "Azure Synapse Analytics",
           "region": "northeurope"
-        },
-        {
-          "cost": 7785.01,
-          "clientKey": "etihad",
-          "clientName": "Etihad Airways",
-          "month": "2026-11",
-          "resourceName": "stedpprod",
-          "resourceId": "/subscriptions/8222ce10-b482-4ac7-9874-73177da43423/resourceGroups/rg-edp-prod-data-storage-platform/providers/Microsoft.Storage/storageAccounts/stedpprod",
-          "subscriptionName": "EDP2 PROD",
-          "resourceGroup": "rg-edp-prod-data-storage-platform",
-          "service": "Storage",
-          "region": "uaenorth"
         },
         {
           "cost": 7036.48,
@@ -6414,7 +6446,7 @@
           "clientName": "Etihad Airways",
           "month": "2026-11",
           "resourceName": "",
-          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/676f6972-5034-4136-abfe-4fcdf4bfc693/reservations/",
+          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/87017537-77e5-4c01-8d4f-9c48c3944391/reservations/",
           "subscriptionName": "EDP2 PROD",
           "resourceGroup": "Unassigned",
           "service": "Microsoft Fabric",
@@ -6426,7 +6458,7 @@
           "clientName": "Etihad Airways",
           "month": "2026-11",
           "resourceName": "",
-          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/87017537-77e5-4c01-8d4f-9c48c3944391/reservations/",
+          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/676f6972-5034-4136-abfe-4fcdf4bfc693/reservations/",
           "subscriptionName": "EDP2 PROD",
           "resourceGroup": "Unassigned",
           "service": "Microsoft Fabric",
@@ -6445,7 +6477,19 @@
           "region": "uaenorth"
         },
         {
-          "cost": 3493.47,
+          "cost": 3578.22,
+          "clientKey": "etihad",
+          "clientName": "Etihad Airways",
+          "month": "2026-11",
+          "resourceName": "foundry-prod-ai-cp-uaen-02",
+          "resourceId": "/subscriptions/cb6adc14-ada8-4530-ae32-cca4503b33c5/resourceGroups/rg-aicp-uaenorth/providers/Microsoft.CognitiveServices/accounts/foundry-prod-ai-cp-uaen-02",
+          "subscriptionName": "Conversation Platform - PROD",
+          "resourceGroup": "rg-aicp-uaenorth",
+          "service": "SaaS",
+          "region": "All Regions"
+        },
+        {
+          "cost": 3563.28,
           "clientKey": "difc",
           "clientName": "DIFC",
           "month": "2026-11",
@@ -6498,7 +6542,7 @@
           "clientName": "Etihad Airways",
           "month": "2026-11",
           "resourceName": "",
-          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/d2707216-19a1-45ec-9d07-46a136d9fb93/reservations/",
+          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/1cd90b6c-2dde-4580-8236-2569c820bca1/reservations/",
           "subscriptionName": "EDP2 PROD",
           "resourceGroup": "Unassigned",
           "service": "Microsoft Fabric",
@@ -6510,7 +6554,7 @@
           "clientName": "Etihad Airways",
           "month": "2026-11",
           "resourceName": "",
-          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/1cd90b6c-2dde-4580-8236-2569c820bca1/reservations/",
+          "resourceId": "/providers/Microsoft.Capacity/reservationOrders/d2707216-19a1-45ec-9d07-46a136d9fb93/reservations/",
           "subscriptionName": "EDP2 PROD",
           "resourceGroup": "Unassigned",
           "service": "Microsoft Fabric",
@@ -6577,18 +6621,6 @@
           "region": "westeurope"
         },
         {
-          "cost": 2562.95,
-          "clientKey": "etihad",
-          "clientName": "Etihad Airways",
-          "month": "2026-11",
-          "resourceName": "ai-foundry-conv-svc",
-          "resourceId": "/subscriptions/73a0aa03-a5e1-43cc-ac24-36de83ece224/resourceGroups/rg-aics/providers/Microsoft.CognitiveServices/accounts/ai-foundry-conv-svc",
-          "subscriptionName": "AI Hub - PPE",
-          "resourceGroup": "rg-aics",
-          "service": "SaaS",
-          "region": "All Regions"
-        },
-        {
           "cost": 2400.22,
           "clientKey": "difc",
           "clientName": "DIFC",
@@ -6601,16 +6633,16 @@
           "region": "uaenorth"
         },
         {
-          "cost": 2222.3,
+          "cost": 2328.6,
           "clientKey": "etihad",
           "clientName": "Etihad Airways",
           "month": "2026-11",
-          "resourceName": "coworkPOCUsers",
-          "resourceId": "/subscriptions/3c23ba49-ee04-4a66-80e2-3ebffcd96c26/resourceGroups/copilot-credits-rg/providers/Microsoft.PowerPlatform/accounts/coworkPOCUsers",
-          "subscriptionName": "AVD Production",
-          "resourceGroup": "copilot-credits-rg",
-          "service": "Microsoft Copilot Studio",
-          "region": "uaecentral"
+          "resourceName": "ai-foundry-conv-svc",
+          "resourceId": "/subscriptions/73a0aa03-a5e1-43cc-ac24-36de83ece224/resourceGroups/rg-aics/providers/Microsoft.CognitiveServices/accounts/ai-foundry-conv-svc",
+          "subscriptionName": "AI Hub - PPE",
+          "resourceGroup": "rg-aics",
+          "service": "SaaS",
+          "region": "All Regions"
         }
       ]
     }
